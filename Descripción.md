@@ -1,1 +1,1 @@
-Bitácora de lo visto en clase a lo largo del curso "Algoritmos y Estructuras de Datos II" perteneciente a la carrera de Ingeniería en Computadores.
+Bitácora de lo visto en clase a lo largo del curso Algoritmos y Estructuras de Datos II durante el II Semestre del 2019.
