@@ -8,7 +8,7 @@
 
 
 
-((*25/07*))
+*25/07*
 
 Este día fue feriado.
 
