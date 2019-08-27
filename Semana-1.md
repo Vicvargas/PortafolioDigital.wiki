@@ -1,6 +1,6 @@
 **Martes 23/07**
 
-Esta fue((* la primera clase del curso, por lo *))que tanto el profesor como los alumnos nos presentamos. 
+Esta fue la primera clase del curso, por lo que tanto el profesor como los alumnos nos presentamos. 
 
 El profesor procedió a leer la carta al estudiante y conversamos sobre dudas u opiniones que teníamos acerca del curso.
 
