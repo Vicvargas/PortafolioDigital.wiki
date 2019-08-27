@@ -29,12 +29,16 @@ La parte del sistema operativo que gestiona la memoria es el Memory Manager. La 
 
 1. Sin abstracción de memoria: 
 
+
+
 2. Bloque de direcciones: Cada programa consigue una sección de la memoria solo para él. La desventaja de este esquema es que debíamos tener el programa cargado en memoria.
 
 Características: 
 * Registros base y límites.
 * Reubicación dinámica: La instrucción que necesito, la obtengo.
 * Se utilizaba la técnica swapping para lograr la multiprogramación.
+
+
 
 3. Memoria virtual: La memoria virtual se divide en páginas, las cuales son unidades de tamaño del espacio de direcciones virtuales. Las direcciones se asocian a memoria física, pero no necesariamente están en memoria para poder ejecutar el programa. Los programas hacen referencia a las direcciones virtuales; cuando no hay memoria virtual, la memoria se envía a la Memory Management Unity, la cual convierte direcciones de memoria virtuales en direcciones físicas.
 
