@@ -18,4 +18,4 @@ Un sistema operativo es una capa de software encima del hardware. Entre sus func
 * Gestionar la memoria
 * Gestionar los archivos y el disco
 * Gestionar inputs y outputs
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/1200px-Operating_system_placement.svg.png)
+![](https://1.bp.blogspot.com/-6QQPRRAqvnw/Vi0jfvapNmI/AAAAAAAAAvg/GgHdOyGckhQ/s1600/oslayer.png)
