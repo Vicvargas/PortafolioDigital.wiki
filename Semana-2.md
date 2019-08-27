@@ -11,7 +11,7 @@ Tema: Gestión de Memoria
 
 ¿Qué es un sistema operativo? 
 
-Un sistema operativo es una capa de software encima del hardware.
+Un sistema operativo es una capa de software encima del hardware. Se encuentra en el ROM para evitar un problema de ejecución.
 
 ![](https://www.tutorialspoint.com/computer_fundamentals/images/operating_system.jpg)
 
@@ -23,4 +23,8 @@ Un sistema operativo es una capa de software encima del hardware.
 * Gestionar los archivos y el disco
 * Gestionar inputs y outputs
 
+La parte del sistema operativo que gestiona la memoria es el Memory Manager. La forma en que gestionamos la memoria ha cambiado a través del tiempo para permitir el multiprogramming. 
 
+Esquemas de gestión de memoria
+
+Sin abstracción de memoria: 
