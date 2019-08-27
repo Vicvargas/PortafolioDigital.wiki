@@ -30,8 +30,9 @@ La parte del sistema operativo que gestiona la memoria es el Memory Manager. La 
 Sin abstracción de memoria: 
 
 Bloque de direcciones: Cada programa consigue una sección de la memoria solo para él. La desventaja de este esquema es que debíamos tener el programa cargado en memoria.
-Características: * Registros base y límites.
-                 * Reubicación dinámica: La instrucción que necesito, la obtengo.
-                 * Se utilizaba la técnica swapping para lograr la multiprogramación.
+Características: 
+* Registros base y límites.
+* Reubicación dinámica: La instrucción que necesito, la obtengo.
+* Se utilizaba la técnica swapping para lograr la multiprogramación.
 
 
