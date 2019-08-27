@@ -25,6 +25,6 @@ Un sistema operativo es una capa de software encima del hardware. Se encuentra e
 
 La parte del sistema operativo que gestiona la memoria es el Memory Manager. La forma en que gestionamos la memoria ha cambiado a través del tiempo para permitir el multiprogramming. 
 
-Esquemas de gestión de memoria
+**Esquemas de gestión de memoria**
 
 Sin abstracción de memoria: 
