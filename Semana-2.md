@@ -42,3 +42,4 @@ Características:
 
 3. Memoria virtual: La memoria virtual se divide en páginas, las cuales son unidades de tamaño del espacio de direcciones virtuales. Las direcciones se asocian a memoria física, pero no necesariamente están en memoria para poder ejecutar el programa. Los programas hacen referencia a las direcciones virtuales; cuando no hay memoria virtual, la memoria se envía a la Memory Management Unity, la cual convierte direcciones de memoria virtuales en direcciones físicas.
 
+![](https://i0.wp.com/image.slidesharecdn.com/admonmemory-120704091758-phpapp02/95/administracin-de-memoria-11-728.jpg?zoom=2)
