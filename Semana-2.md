@@ -27,11 +27,10 @@ La parte del sistema operativo que gestiona la memoria es el Memory Manager. La 
 
 **Esquemas de gestión de memoria**
 
-1. Sin abstracción de memoria: 
+1. Sin abstracción de memoria: El programa veía directamente a la memoria física y trabajaba con movimientos entre registros, lo cual complicaba mucho el hecho de poder realizar varios procesos a la vez. Una desventaja de este esquema es que los programas de usuario pueden dañar el SO con facilidad al acceder voluntaria o involuntariamente a direcciones de memoria incorrectas. Se podía lograr multiprogramming por medio de reubicación estática.
 
 
-
-2. Bloque de direcciones: Cada programa consigue una sección de la memoria solo para él. La desventaja de este esquema es que debíamos tener el programa cargado en memoria.
+2. Abstracción de memoria (Bloque de direcciones): Cada programa consigue una sección de la memoria solo para él. La desventaja de este esquema es que debíamos tener el programa cargado en memoria.
 
 Características: 
 * Registros base y límites.
@@ -42,4 +41,4 @@ Características:
 
 3. Memoria virtual: La memoria virtual se divide en páginas, las cuales son unidades de tamaño del espacio de direcciones virtuales. Las direcciones se asocian a memoria física, pero no necesariamente están en memoria para poder ejecutar el programa. Los programas hacen referencia a las direcciones virtuales; cuando no hay memoria virtual, la memoria se envía a la Memory Management Unity, la cual convierte direcciones de memoria virtuales en direcciones físicas.
 
-![](https://i0.wp.com/image.slidesharecdn.com/admonmemory-120704091758-phpapp02/95/administracin-de-memoria-11-728.jpg?zoom=2)
+
