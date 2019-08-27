@@ -11,7 +11,11 @@ Tema: Gestión de Memoria
 
 ¿Qué es un sistema operativo? 
 
-Un sistema operativo es una capa de software encima del hardware. Entre sus funciones se encuentran:
+Un sistema operativo es una capa de software encima del hardware.
+
+![](https://www.tutorialspoint.com/computer_fundamentals/images/operating_system.jpg)
+
+ Entre sus funciones se encuentran:
 * Proveer un API a los desarrolladores
 * Administrar los recursos de la PC
 * Gestionar los procesos
@@ -19,4 +23,4 @@ Un sistema operativo es una capa de software encima del hardware. Entre sus func
 * Gestionar los archivos y el disco
 * Gestionar inputs y outputs
 
-![](https://www.tutorialspoint.com/computer_fundamentals/images/operating_system.jpg)
+
