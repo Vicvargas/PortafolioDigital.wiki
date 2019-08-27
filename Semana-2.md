@@ -29,8 +29,7 @@ La parte del sistema operativo que gestiona la memoria es el Memory Manager. La 
 
 1. Sin abstracción de memoria: El programa veía directamente a la memoria física y trabajaba con movimientos entre registros, lo cual complicaba mucho el hecho de poder realizar varios procesos a la vez. Una desventaja de este esquema es que los programas de usuario pueden dañar el SO con facilidad al acceder voluntaria o involuntariamente a direcciones de memoria incorrectas. Se podía lograr multiprogramming por medio de reubicación estática.
 
-![](https://i0.wp.com/image.slidesharecdn.com/04administracindememoriav1-140918184630-phpapp02/95/so-administracin-de-memoria-10-638.jpg?zoom=2)
-
+![](https://image.slidesharecdn.com/04administracindememoriav1-140918184630-phpapp02/95/so-administracin-de-memoria-11-638.jpg?cb=1551154995)
 
 2. Abstracción de memoria (Bloque de direcciones): Cada programa consigue una sección de la memoria solo para él. La desventaja de este esquema es que debíamos tener el programa cargado en memoria.
 
