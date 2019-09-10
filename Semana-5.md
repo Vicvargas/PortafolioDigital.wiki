@@ -1,154 +1,82 @@
-**Martes 03/09/19**
 
-**Actividad**
-
-Al inicio de la clase el profesor se encargó de leer y explicar las especificaciones del proyecto y de evacuar dudas o preguntas que tuviéramos acerca de éste.
-
+**Martes 20/08/19**
 
 **Contenidos**
 
-¿Qué es tiempo?
-Tiempo de CPU; cuántas instrucciones ejecuto en x segundos.
+**Punteros: Arrays y aritmética**
 
-Velocidad de reloj
+Declarar un array como int vec [5] es asignar un contiguo bloque de memoria. La variable vec es un puntero al primer elemento del array.
 
-Frecuencia a la que corre el CPU (Hz).
+Referencias
+Significa casi lo mismo que un puntero, aunque es más usado en el contexto de pasar parámetros. Puntero se usa más en C++ y referencia en otros lenguajes. C++ soporta el tipo de dato referencia.
 
-CPU Performance
+Pasar parámetros en C++
 
-Ciclos por instrucción
-Instrucción por ciclo/segundo
-Instrucciones elementales vs instrucciones compuestas
+Existe paso de parámetros por valor y por referencia.
 
+Por valor: El caller no va a ver los cambios hechos por el callee a los parámetros pasados. El callee recibe una copia independiente del parámetro.
 
-Instrucciones elementales
+Por referencia: Pasar un parámetro por referencia es recibir un puntero a un parámetro.
+El caller ve los cambios hechos por el callee.
 
-Siempre toman el mismo tiempo y éste no depende del tamaño del input.
+En C++ existen new y delete que son equivalentes a malloc en C++.
 
-No interesa cuántos ciclos de reloj la instrucción necesita para ser ejecutada.
-
-T es una variable que denota el tiempo requerido para ejecutar la instrucción. Depende de la arquitectur y el hardware.
-
-Instrucciones de tiempo constante
-
-Aritméticas (+,-,/,%,^)
-Operaciones de corrimiento (Bitwise) (<<,>>)
-Logical operators (==, !=, and, or, ~)
-Jumps(return values, method, calls)
-Asignación de una variable o acceso a estructura indexada
-
-Time Complexity Example 
-
-boolean search(int arr[], int n){
-boolean flag = false; //una declaración más una asignación = 2T
-
-for(int i = 0; i<n, i++,){ //una declaración más asignación = 2T
-                          //una comparación = 1T
-                         //un incremento = 1T
-  if(arr[i] == num){ //una comparación = 1T 
-                    //acceso a una estructura indexada = 1T
+Garbage collector: Hace un mapeo de todas las referencias en el heap.
+Tiene dos fases:
+Fase de marcado: Identifica las fases del heap que están siendo utilizadas y las que no.
+Fase de reclamación: Todas las celdas de memoria las retorna al memory pool.
 
 
-break; //un jump = 1T
-}
+**Jueves 22/08/19**
 
-} }
+**Algoritmo**
 
-En el if, se saca la complejidad de la condición y del else, la que sea mayor se la sumo al if.
-Total time: 2T + N(StatementsT + T) + (N-1) T
+Conjunto de instrucciones finitas y ordenadas para resolver un problema. Las instrucciones son computables y dan un resultado en un tiempo finito.
+Un algoritmo es:
+Ordenado
+Finito
+Determinístico
+Efectivo
+Con input/output
 
-**Clase de reposición**
+Eficaz: Cumplir con las tareas que quería.
+Eficiente: Hacerlo de la forma más óptima.
 
-**Best, Worst and Average**
+Análisis de algoritmos
+Metodología para estimar el consumo de recursos de un algoritmo.
 
-Best scenario: Resource usage at least.
-Worst scenario: Resource usage at most.
-Average scenario: Average resource usage.
+Se analizan algoritmos para ver si me va a servir en lo que yo necesito.
+Comparar con otros que tienen las misma funcionalidad para saber cuál es el mejor.
+Permite clasificar problemas por dificultad.
+Permite predecir el rendimiento para poder tomar decisiones.
+Mejor entendimiento de los algoritmos y por ende, podemos mejorarlos.
 
-Common orders of growth 
+Factores que afectan el runtime de un algoritmo:
 
-Problemas comunes
-l 
-logN
-N
-NlogN
-N^2
-N^3
-
-Problemas difíciles
-2^N
-N!
-
-Notación asintótica
-
-Cómo el tiempo de ejecución crece cuando crece el input.
-
-Analizar la función
-
-Captura el comportamimento de todos los algoritmos con input grandes.
-
-Big O se utiliza para medir la complejidad de un programa.
-
-**Algoritmos de Búsqueda**
-
-Búsqueda Secuencial 
-
-Es el más simple.
-Usado para buscar elemento en el medio del array.
-Complejidad O(n).
-
-Búsqueda Binaria
-
-Compara el input con el elemento en el medio del array.
-Si el input hace match, retorna el índice al elemento. De otra manera, parte el array y así lo trabaja. 
-Complejidad O(logN)
-
-Búsqueda por interpolación
-
-Trata de calcular un mejor medio.
-Complejidad O(n).
-
-Fórmula: middle = low + ((number - array[low])*(high - low) / (array[high] - array[low]));
-
-Hashing
-
-Permite mapear un conjunto grande de datos. Permite convertir una llave en un índice. Cada bucket (slot) en el hash table tiene asignado un set de datos. Puede mapear varias keys al mismo índice.
-
-Aritmética Modular
-
-ELegir un número primo.
-
-El número define los buckets del hash.
-
-Mid-Square Method
-
-Elevar a la 2 el key value.
-
-Toma los dígitos r del resultado.
-
-Da un valor entre 0 y (2^r) -1.
-
-Se toman los dígitos del centro.
-
-Método Truncado
-
-Ignora parte del key y usa el resto como índice.
-No necesita números sucesivos.
-
-Método Folding
-
-Divide la key en partes.
-Combina las partes.
-Por ejemplo, dividir un número de 8 dígitos en grupos de 3 y sumar los grupos.
-
-¿Cuál es el problema del Hash?
-
-Las colisiones. Dos o más keys con el mismo índice, decisión errónea de función hash.
-
-Problemas: HashTable pequeña y muchos keys.
-
-**Tarea moral: ¿Cómo lidiar con colisiones?**
+CPU, memoria, disco
+Compilador
+Lenguaje de programación
+Sistema operativo
+Desarrollador
+Tamaño del input
+Aplicaciones que se estén ejecutando en el computador
 
 
+¿Cómo deberia comparar el algoritmo para saber quién es mejor?
+Tiempo (CPU): ¿Cuánto tiempo dura ejecutándose en una máquina específica?
+Espacio(Disco/Memoria) ¿Cuánto espacio consume el programa?
+Otros: 
+Ancho de banda 
+Dispositivos perifeŕicos
 
+Formas de saber cuál algoritmo es más eficiente
+Empírica: Benchmark. Hago un zip y veo cual archivo ocupa menos espacio.
+Simulacional: Probar cuando la carpeta tiene x dato. Pero lo malo es que no se puede probar con todas las posibilidades. 
+Analítico: Modelo matemático (tiempo y espacio).
 
+Complejidad Computacional 
+Clasifica el tiempo que toma un algoritmo.
+Representa un algoritmo en función del tamaño del input.
+Se enfoca en operaciones dominantes (primitivas)
+Es estimado por conteo de instrucciones elementales.
+Se analiza la tasa de crecimiento de la función.
