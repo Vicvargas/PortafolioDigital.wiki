@@ -2,7 +2,7 @@
 
 **Contenidos**
 
-Punteros: Arrays y aritmética
+**Punteros: Arrays y aritmética**
 
 Declarar un array como int vec [5] es asignar un contiguo bloque de memoria. La variable vec es un puntero al primer elemento del array.
 
@@ -28,7 +28,7 @@ Fase de reclamación: Todas las celdas de memoria las retorna al memory pool.
 
 **Jueves 22/08/19**
 
-Algoritmo
+**Algoritmo**
 
 Conjunto de instrucciones finitas y ordenadas para resolver un problema. Las instrucciones son computables y dan un resultado en un tiempo finito.
 Un algoritmo es:
