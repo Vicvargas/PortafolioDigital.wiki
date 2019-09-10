@@ -25,3 +25,52 @@ Tiene dos fases:
 Fase de marcado: Identifica las fases del heap que están siendo utilizadas y las que no.
 Fase de reclamación: Todas las celdas de memoria las retorna al memory pool.
 
+
+**Jueves 22/08/19**
+
+Algoritmo
+
+Conjunto de instrucciones finitas y ordenadas para resolver un problema. Las instrucciones son computables y dan un resultado en un tiempo finito.
+Un algoritmo es:
+Ordenado
+Finito
+Determinístico
+Efectivo
+Con input/output
+
+Eficaz: Cumplir con las tareas que quería.
+Eficiente: Hacerlo de la forma más óptima.
+
+Análisis de algoritmos
+Metodología para estimar el consumo de recursos de un algoritmo.
+
+Se analizan algoritmos para ver si me va a servir en lo que yo necesito.
+Comparar con otros que tienen las misma funcionalidad para saber cuál es el mejor.
+Permite clasificar problemas por dificultad.
+Permite predecir el rendimiento para poder tomar decisiones.
+Mejor entendimiento de los algoritmos y por ende, podemos mejorarlos.
+
+Factores que afectan el runtime de un algoritmo:
+
+CPU, memoria, disco
+Compilador
+Lenguaje de programación
+Sistema operativo
+Desarrollador
+Tamaño del input
+Aplicaciones que se estén ejecutando en el computador
+
+
+¿Cómo deberia comparar el algoritmo para saber quién es mejor?
+Tiempo (CPU): ¿Cuánto tiempo dura ejecutándose en una máquina específica?
+Espacio(Disco/Memoria) ¿Cuánto espacio consume el programa?
+Otros: 
+Ancho de banda 
+Dispositivos perifeŕicos
+
+Formas de saber cuál algoritmo es más eficiente
+Empírica: Benchmark. Hago un zip y veo cual archivo ocupa menos espacio.
+Simulacional: Probar cuando la carpeta tiene x dato. Pero lo malo es que no se puede probar con todas las posibilidades. 
+Analítico: Modelo matemático (tiempo y espacio).
+
+Complejidad Computacional 
