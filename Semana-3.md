@@ -35,7 +35,6 @@ Resize memory
 ¿Cómo interactuar con el heap?
 C provee un API:
 * malloc ↘
-
            Asignan espacio          
 * calloc ↗
 
