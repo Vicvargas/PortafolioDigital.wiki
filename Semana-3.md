@@ -35,6 +35,7 @@ Resize memory
 ¿Cómo interactuar con el heap?
 C provee un API:
 * malloc ↘
+
             Asignan espacio
 
         
@@ -46,3 +47,37 @@ C provee un API:
 
 ![](https://support.novell.com/techcenter/articles/img/ana1997030103.gif)
 _Memory leak example_
+
+¿Cuándo crear variables en el heap y cuándo en el stack?
+Usar heap cuando:
+Necesito asignar largos bloques de memoria.
+Usar la variable mucho tiempo.
+Crear una estructura que crece dinámicamente.
+
+Usar stack cuando:
+Necesito guardar variables pequeñas.
+No necesito que se ejecuten fuera de un método.
+La variable no crece dinámicamente.
+
+Ventajas y desventajes del Heap y Stack 
+
+Heap
+✔ El programador controla cuando asigna memoria
+✔ El tamaño de la asignación de memoria es controlable
+
+✘ Más trabajo porque el programador gestiona la memoria
+✘ El programador puede provocar errores
+
+Stack 
+✔ Las variables dependen de la ejecución del método
+✔ Eficiente en tiempo y espacio
+✔ Evita daños colaterales
+
+✘ Short lifetime: Solo existe en el scope del método
+✘ No se puede comunicar entre quien hace el llamado y el método donde se crean las variables
+
+
+Punteros ☠
+
+
+
