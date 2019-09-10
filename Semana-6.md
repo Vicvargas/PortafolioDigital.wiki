@@ -151,4 +151,78 @@ Problemas: HashTable pequeña y muchos keys.
 
 
 
+**Jueves 05/08/19**
 
+**Pathfinding**
+
+Finds the shortest route between two points.
+Used to solve mazes.
+It's based on Dijkstra algorithm.
+
+We can abstract its functionality by saying it is an algorithm that explores the adjacent nodes and selecting the closest. Usually implemented as am algorithm based on a matrix.
+
+Forma más simple de aplicarlo: Que no hayan obstáculos.
+
+Random Bouncing
+
+Algorithm will have stupid behavior.
+
+Tries to go directly to the goal, if find an obstacle, se mueve en una posición random.
+
+Object Tracing
+
+Maze solving strategy.
+Trata de bordear la pared hasta poder pasar hacia la meta.
+
+Bread-First Search
+
+Based on graphs search
+Se tiene una celda inicial y una final, desde la inicial se hacen saltos hacia otras celdas. 
+Es ineficiente.
+Si hay un camino hacia la celda final, este algoritmo lo encontrará.
+
+Distance-First Search
+
+Si me muevo en diagonal, tiene un costo de dos. This means a square tour.
+
+Better heuristic pathfinding
+
+Based on the closest distance to the target. The algorithm will make a better decision, will process fewer cells, take less time to perform the calculation and you will get a much smarter route
+
+This algorithm maybe doesn't find the optimal path. Trata de tomar una mejor decisión en lugar de hacerlo como una onda expansiva. Reduce la cantidad de celdas que estoy revisando. Se calcula en menor tiempo.
+
+A*
+
+Preciso
+Rápido
+Uno de los más comunes en videojuegos
+Demasiado configurable según el contexto
+
+Se agRega el punto inicial a un openlist. Chequeo las celdas adyacentes al punto que acabo de agregar al openlist y los agrego, guardo el punto inicial como el padre. Remuevo la celda que acabo de agregar y la agrego al closedlist. Decisión: Tomar uno de los que quedaron en el open list y así iterativamente. 
+
+Yo calculo un costo asociado a cada celda:
+
+**F = G+H**
+
+G: Movimiento desde el punto inicial a cualquier otro en el grid.
+H: Costo estimado de moverse desde cualquier celda de la matriz hacia el punto que quiero llegar (heurístico).
+
+Tenemos que elegir la celda que tenga el menor F del openlist. 
+
+¿Cómo calcular H?
+
+Distancia de Manhattan
+
+dx = abs(targetx-currentx)
+dy = abd(targety - currenty)
+
+El valor de H se calcula una única vez para todas las celdas.
+
+Cálculo de G
+
+Costo de movimiento horizontal: 10
+Costo de movimiento diagonal: 14
+
+
+
+                      
