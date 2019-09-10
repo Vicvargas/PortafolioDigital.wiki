@@ -1,4 +1,4 @@
-**Martes 03/09/19**
+**Martes 27/08/19**
 
 **Actividad**
 
@@ -151,7 +151,7 @@ Problemas: HashTable pequeña y muchos keys.
 
 
 
-**Jueves 05/08/19**
+**Jueves 29/08/19**
 
 **Pathfinding**
 
