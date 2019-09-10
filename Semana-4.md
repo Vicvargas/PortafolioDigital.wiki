@@ -74,3 +74,8 @@ Simulacional: Probar cuando la carpeta tiene x dato. Pero lo malo es que no se p
 Analítico: Modelo matemático (tiempo y espacio).
 
 Complejidad Computacional 
+Clasifica el tiempo que toma un algoritmo.
+Representa un algoritmo en función del tamaño del input.
+Se enfoca en operaciones dominantes (primitivas)
+Es estimado por conteo de instrucciones elementales.
+Se analiza la tasa de crecimiento de la función.
