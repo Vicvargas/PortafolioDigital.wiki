@@ -1,81 +1,41 @@
-**Martes 20/08/19**
+**Jueves 13/08/19**
 
-**Contenidos**
+¿Cuál es el punto de especificar un tipo al puntero?
+Da una pista para saver el tipo de la variable a la que apunta. Ayuda a chequear errores y para saber cuántos bytes hay que leer.
 
-**Punteros: Arrays y aritmética**
+Normalmente usamos punteros para lidiar con variables en el heap, pero también se pueden usar en el stack.
 
-Declarar un array como int vec [5] es asignar un contiguo bloque de memoria. La variable vec es un puntero al primer elemento del array.
+**Se usa el operador & para asignarle valor a un puntero.**
 
-Referencias
-Significa casi lo mismo que un puntero, aunque es más usado en el contexto de pasar parámetros. Puntero se usa más en C++ y referencia en otros lenguajes. C++ soporta el tipo de dato referencia.
+Para obtener el valor al que apunta el puntero es *. Cuando inicializo un puntero se le asigna un "bad value", o sea, una random adress. 
 
-Pasar parámetros en C++
+**RECORDAR SIEMPRE INICIALIZAR LOS PUNTEROS **
 
-Existe paso de parámetros por valor y por referencia.
+Un puntero puede apuntar a NULL, o sea, dirección de memoria 0. Desreferenciar un puntero a NULL causa un runtime error.
 
-Por valor: El caller no va a ver los cambios hechos por el callee a los parámetros pasados. El callee recibe una copia independiente del parámetro.
+Operador * 
 
-Por referencia: Pasar un parámetro por referencia es recibir un puntero a un parámetro.
-El caller ve los cambios hechos por el callee.
+Devuelve el valor al que apunta el puntero. Lo que hace es desreferenciar un puntero.
 
-En C++ existen new y delete que son equivalentes a malloc en C++.
+Sharing
 
-Garbage collector: Hace un mapeo de todas las referencias en el heap.
-Tiene dos fases:
-Fase de marcado: Identifica las fases del heap que están siendo utilizadas y las que no.
-Fase de reclamación: Todas las celdas de memoria las retorna al memory pool.
+Es tener más de un puntero apuntando hacia la misma data. 
 
+Shallow copy
 
-**Jueves 22/08/19**
+Hacer una copia de la referencia, no de la data.
 
-**Algoritmo**
+Deep copy
 
-Conjunto de instrucciones finitas y ordenadas para resolver un problema. Las instrucciones son computables y dan un resultado en un tiempo finito.
-Un algoritmo es:
-Ordenado
-Finito
-Determinístico
-Efectivo
-Con input/output
-
-Eficaz: Cumplir con las tareas que quería.
-Eficiente: Hacerlo de la forma más óptima.
-
-Análisis de algoritmos
-Metodología para estimar el consumo de recursos de un algoritmo.
-
-Se analizan algoritmos para ver si me va a servir en lo que yo necesito.
-Comparar con otros que tienen las misma funcionalidad para saber cuál es el mejor.
-Permite clasificar problemas por dificultad.
-Permite predecir el rendimiento para poder tomar decisiones.
-Mejor entendimiento de los algoritmos y por ende, podemos mejorarlos.
-
-Factores que afectan el runtime de un algoritmo:
-
-CPU, memoria, disco
-Compilador
-Lenguaje de programación
-Sistema operativo
-Desarrollador
-Tamaño del input
-Aplicaciones que se estén ejecutando en el computador
+Hace una copia de la data. Se usan las instrucciones memcpy o strcpy.
 
 
-¿Cómo deberia comparar el algoritmo para saber quién es mejor?
-Tiempo (CPU): ¿Cuánto tiempo dura ejecutándose en una máquina específica?
-Espacio(Disco/Memoria) ¿Cuánto espacio consume el programa?
-Otros: 
-Ancho de banda 
-Dispositivos perifeŕicos
+**Jueves 15/08/19**
 
-Formas de saber cuál algoritmo es más eficiente
-Empírica: Benchmark. Hago un zip y veo cual archivo ocupa menos espacio.
-Simulacional: Probar cuando la carpeta tiene x dato. Pero lo malo es que no se puede probar con todas las posibilidades. 
-Analítico: Modelo matemático (tiempo y espacio).
 
-Complejidad Computacional 
-Clasifica el tiempo que toma un algoritmo.
-Representa un algoritmo en función del tamaño del input.
-Se enfoca en operaciones dominantes (primitivas)
-Es estimado por conteo de instrucciones elementales.
-Se analiza la tasa de crecimiento de la función.
+Este día fue feriado.
+
+
+
+
+
