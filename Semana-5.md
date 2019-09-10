@@ -43,10 +43,14 @@ boolean search(int arr[], int n){
 boolean flag = false; //una declaración más una asignación = 2T
 
 for(int i = 0; i<n, i++,){ //una declaración más asignación = 2T
+
                           //una comparación = 1T
+
                          //un incremento = 1T
+
   if(arr[i] == num){ //una comparación = 1T 
                     //acceso a una estructura indexada = 1T
+
 
 break; //un jump = 1T
 }
