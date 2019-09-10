@@ -1,6 +1,4 @@
-
-***
-**Martes 03/09/19 **
+**Martes 03/09/19**
 
 **Actividad**
 
@@ -61,7 +59,7 @@ Total time: 2T + N(StatementsT + T) + (N-1) T
 
 **Clase de reposición**
 
-Best, Worst and Average
+**Best, Worst and Average**
 
 Best scenario: Resource usage at least.
 Worst scenario: Resource usage at most.
@@ -91,7 +89,7 @@ Captura el comportamimento de todos los algoritmos con input grandes.
 
 Big O se utiliza para medir la complejidad de un programa.
 
-Algoritmos de Búsqueda
+**Algoritmos de Búsqueda**
 
 Búsqueda Secuencial 
 
