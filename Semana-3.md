@@ -34,10 +34,13 @@ Resize memory
 
 ¿Cómo interactuar con el heap?
 C provee un API:
-* malloc ♥
-* calloc
-* realloc
-* free
+* malloc ↘
+           Asignan espacio
+* calloc ↗
+
+* realloc → Reasigna o edita espacio
+
+* free → Libera espacio
 
 ![](https://support.novell.com/techcenter/articles/img/ana1997030103.gif)
 _Memory leak example_
