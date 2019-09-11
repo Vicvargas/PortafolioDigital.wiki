@@ -13,19 +13,19 @@ Para obtener el valor al que apunta el puntero es *. Cuando inicializo un punter
 
 Un puntero puede apuntar a NULL, o sea, dirección de memoria 0. Desreferenciar un puntero a NULL causa un runtime error.
 
-Operador * 
+**Operador ***
 
 Devuelve el valor al que apunta el puntero. Lo que hace es desreferenciar un puntero.
 
-Sharing
+**Sharing**
 
 Es tener más de un puntero apuntando hacia la misma data. 
 
-Shallow copy
+**Shallow copy**
 
 Hacer una copia de la referencia, no de la data.
 
-Deep copy
+**Deep copy**
 
 Hace una copia de la data. Se usan las instrucciones memcpy o strcpy.
 
