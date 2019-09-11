@@ -115,17 +115,17 @@ Complejidad O(n).
 
 **Búsqueda Binaria**
 
-Compara el input con el elemento en el medio del array.
+* Compara el input con el elemento en el medio del array.
 
-Si el input hace match, retorna el índice al elemento. De otra manera, parte el array y así lo trabaja. 
+* Si el input hace match, retorna el índice al elemento. De otra manera, parte el array y así lo trabaja. 
 
-Complejidad O(logN)
+* Complejidad O(logN)
 
-Búsqueda por interpolación
+* Búsqueda por interpolación
 
-Trata de calcular un mejor medio.
+* Trata de calcular un mejor medio.
 
-Complejidad O(n).
+* Complejidad O(n).
 
 Fórmula: middle = low + ((number - array[low])*(high - low) / (array[high] - array[low]));
 
@@ -135,9 +135,9 @@ Permite mapear un conjunto grande de datos. Permite convertir una llave en un í
 
 **Aritmética Modular**
 
-ELegir un número primo.
+* ELegir un número primo.
 
-El número define los buckets del hash.
+* El número define los buckets del hash.
 
 **Mid-Square Method**
 
@@ -251,6 +251,10 @@ Cálculo de G
 
 Costo de movimiento horizontal: 10
 Costo de movimiento diagonal: 14
+
+**Actividad**
+
+Realizamos en parejas una actividad en la que hicimos un algoritmo A* sobre una matriz 10x10 en clase, debíamos terminarlo y también traerlo sin resolver para la siguiente clase. En la siguiente clase hicimos intercambio de algoritmos entre las parejas y resolvimos el que nos tocó a cada uno, luego, una persona de cada pareja debía verificar si lo que hizo la persona resolviendo su algoritmo era correcto.
 
 ![](https://i.imgur.com/8F5c342.png)
 
