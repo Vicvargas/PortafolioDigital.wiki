@@ -22,6 +22,10 @@ El caller ve los cambios hechos por el callee.
 
 En C++ existen new y delete que son equivalentes a malloc en C++.
 
+**Tarea moral**
+
+Aprender qué el operador ->.
+
 **Garbage collector:** Hace un mapeo de todas las referencias en el heap.
 Tiene dos fases:
 Fase de marcado: Identifica las fases del heap que están siendo utilizadas y las que no.
