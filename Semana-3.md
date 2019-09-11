@@ -58,7 +58,8 @@ C provee un API:
 ![](https://support.novell.com/techcenter/articles/img/ana1997030103.gif)
 _Memory leak example_
 
-¿Cuándo crear variables en el heap y cuándo en el stack?
+**¿Cuándo crear variables en el heap y cuándo en el stack?**
+
 Usar heap cuando:
 
 Necesito asignar largos bloques de memoria.
@@ -75,7 +76,7 @@ No necesito que se ejecuten fuera de un método.
 
 La variable no crece dinámicamente.
 
-**Ventajas y desventajes del Heap y Stack **
+**Ventajas y desventajes del Heap y Stack**
 
 **Heap**
 
@@ -101,7 +102,7 @@ La variable no crece dinámicamente.
 ✘ No se puede comunicar entre quien hace el llamado y el método donde se crean las variables
 
 
-Punteros ☠ 
+**Punteros** ☠ 
 
 Hay muchas cosas que solo se pueden hacer con punteros. Cuando una variable se crea, se le asigna memoria a ésta. El puntero no almacena el valor de la variable, sino que solo la apunta. Almacena una referencia a otro valor, o sea, almacena la dirección de memoria de un valor en memoria.
 
