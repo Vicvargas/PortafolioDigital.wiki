@@ -44,7 +44,7 @@ Frecuencia a la que corre el CPU (Hz).
 
     ❀   Asignación de una variable o acceso a estructura indexada
 
-Time Complexity Example 
+**Time Complexity Example** 
 
 boolean search(int arr[], int n){
 
@@ -177,53 +177,55 @@ Problemas: HashTable pequeña y muchos keys.
 
 **Pathfinding**
 
-Finds the shortest route between two points.
+Encuentra la ruta más corta.
 
-Used to solve mazes.
+Usado para resolver laberintos.
 
-It's based on Dijkstra algorithm.
+Basado en el algoritmo de Dikjstra.
 
-We can abstract its functionality by saying it is an algorithm that explores the adjacent nodes and selecting the closest. Usually implemented as am algorithm based on a matrix.
+Podemos decir que su funcionalidad es explorar nodos adyacentes y seleccionando los más cercanos. Usualmente se implementa como un algoritmo basado en una matriz.
+
 
 Forma más simple de aplicarlo: Que no hayan obstáculos.
 
 **Random Bouncing**
 
-Algorithm will have stupid behavior.
+Este algoritmo tendrá un comportamiento tonto.
 
-Tries to go directly to the goal, if find an obstacle, se mueve en una posición random.
+Trata de ir directamente a la meta, si encuentra un obstáculo, se mueve en una posición random.
 
 **Object Tracing**
 
-Maze solving strategy.
+Estrategia para resolver laberintos
+
 Trata de bordear la pared hasta poder pasar hacia la meta.
 
 **Bread-First Search**
 
-Based on graphs search
-Se tiene una celda inicial y una final, desde la inicial se hacen saltos hacia otras celdas. 
-Es ineficiente.
-Si hay un camino hacia la celda final, este algoritmo lo encontrará.
+* Basada en búsqueda de grafos.
+* Se tiene una celda inicial y una final, desde la inicial se hacen saltos hacia otras celdas. 
+* Es ineficiente.
+* Si hay un camino hacia la celda final, este algoritmo lo encontrará.
 
 **Distance-First Search**
 
-Si me muevo en diagonal, tiene un costo de dos. This means a square tour.
+Si me muevo en diagonal, tiene un costo de dos. Esto significa un square tour.
 
 **Better heuristic pathfinding**
 
-Based on the closest distance to the target. The algorithm will make a better decision, will process fewer cells, take less time to perform the calculation and you will get a much smarter route
+Basado en la distancia más corta hacia la meta. El algoritmo tomará la mejor decisión, procesará menor cantidad de celdas, tomará menos tiempo para hacer el cálculo y brindará una ruta mucho más inteligente.
 
-This algorithm maybe doesn't find the optimal path. Trata de tomar una mejor decisión en lugar de hacerlo como una onda expansiva. Reduce la cantidad de celdas que estoy revisando. Se calcula en menor tiempo.
+Este algoritmo tal vez no encuentre el camino más óptimo. Trata de tomar una mejor decisión en lugar de hacerlo como una onda expansiva. Reduce la cantidad de celdas que estoy revisando. Se calcula en menor tiempo.
 
 **A***
 
-Preciso
+* Preciso
 
-Rápido
+* Rápido
 
-Uno de los más comunes en videojuegos
+* Uno de los más comunes en videojuegos
 
-Demasiado configurable según el contexto
+* Demasiado configurable según el contexto
 
 **Funcionamiento**
 
