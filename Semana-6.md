@@ -17,11 +17,11 @@ Frecuencia a la que corre el CPU (Hz).
 
 **CPU Performance**
 
-✮ Ciclos por instrucción
+✮  Ciclos por instrucción
 
-✮ Instrucción por ciclo/segundo
+✮  Instrucción por ciclo/segundo
 
-✮ Instrucciones elementales vs instrucciones compuestas
+✮  Instrucciones elementales vs instrucciones compuestas
 
 
 **Instrucciones elementales**
@@ -34,13 +34,13 @@ Frecuencia a la que corre el CPU (Hz).
 
 Instrucciones de tiempo constante
 
-❀  Aritméticas (+,-,/,%,^)
+❀   Aritméticas (+,-,/,%,^)
 
-❀  Operaciones de corrimiento (Bitwise) (<<,>>)
+❀   Operaciones de corrimiento (Bitwise) (<<,>>)
 
-❀  Logical operators (==, !=, and, or, ~)
+❀   Logical operators (==, !=, and, or, ~)
 
-❀  Jumps(return values, method, calls)
+❀   Jumps(return values, method, calls)
 
 ❀ Asignación de una variable o acceso a estructura indexada
 
