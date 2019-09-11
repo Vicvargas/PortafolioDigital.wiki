@@ -101,14 +101,13 @@ Un algoritmo es:
 
 **Formas de saber cuál algoritmo es más eficiente**
 
-**Empírica: Benchmark. Hago un zip y veo cual archivo ocupa menos espacio.**
+* Empírica: Benchmark. Hago un zip y veo cual archivo ocupa menos espacio.
 
-**Simulacional: Probar cuando la carpeta tiene x dato. Pero lo malo es que no se puede probar con todas las **
-**posibilidades. **
+* Simulacional: Probar cuando la carpeta tiene x dato. Pero lo malo es que no se puede probar con todas las  posibilidades. 
 
-**Analítico: Modelo matemático (tiempo y espacio).**
+* Analítico: Modelo matemático (tiempo y espacio).
 
-**Complejidad Computacional** 
+Complejidad Computacional
 
 Clasifica el tiempo que toma un algoritmo.
 
