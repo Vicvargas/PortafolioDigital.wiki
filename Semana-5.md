@@ -107,7 +107,7 @@ Un algoritmo es:
 
 * Analítico: Modelo matemático (tiempo y espacio).
 
-Complejidad Computacional
+**Complejidad Computacional**
 
 Clasifica el tiempo que toma un algoritmo.
 
