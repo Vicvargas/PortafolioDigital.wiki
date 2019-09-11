@@ -54,18 +54,25 @@ _Memory leak example_
 
 ¿Cuándo crear variables en el heap y cuándo en el stack?
 Usar heap cuando:
+
 Necesito asignar largos bloques de memoria.
+
 Usar la variable mucho tiempo.
+
 Crear una estructura que crece dinámicamente.
 
 Usar stack cuando:
+
 Necesito guardar variables pequeñas.
+
 No necesito que se ejecuten fuera de un método.
+
 La variable no crece dinámicamente.
 
 Ventajas y desventajes del Heap y Stack 
 
 Heap
+
 ✔ El programador controla cuando asigna memoria
 
 ✔ El tamaño de la asignación de memoria es controlable
