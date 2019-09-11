@@ -58,46 +58,46 @@ Un algoritmo es:
 
 **Análisis de algoritmos**
 
-Metodología para estimar el consumo de recursos de un algoritmo.
+* Metodología para estimar el consumo de recursos de un algoritmo.
 
-Se analizan algoritmos para ver si me va a servir en lo que yo necesito.
+* Se analizan algoritmos para ver si me va a servir en lo que yo necesito.
 
-Comparar con otros que tienen la misma funcionalidad para saber cuál es el mejor.
+* Comparar con otros que tienen la misma funcionalidad para saber cuál es el mejor.
 
-Permite clasificar problemas por dificultad.
+* Permite clasificar problemas por dificultad.
 
-Permite predecir el rendimiento para poder tomar decisiones.
+* Permite predecir el rendimiento para poder tomar decisiones.
 
-Mejor entendimiento de los algoritmos y por ende, podemos mejorarlos.
+* Mejor entendimiento de los algoritmos y por ende, podemos mejorarlos.
 
-Factores que afectan el runtime de un algoritmo:
+**Factores que afectan el runtime de un algoritmo:**
 
-CPU, memoria, disco
+☼   CPU, memoria, disco
 
-Compilador
+☼    Compilador
 
-Lenguaje de programación
+☼    Lenguaje de programación
 
-Sistema operativo
+☼    Sistema operativo
 
-Desarrollador
+☼    Desarrollador
 
-Tamaño del input
+☼    Tamaño del input
 
-Aplicaciones que se estén ejecutando en el computador
+☼    Aplicaciones que se estén ejecutando en el computador
 
 
 ¿Cómo deberia comparar el algoritmo para saber quién es mejor?
 
-Tiempo (CPU): ¿Cuánto tiempo dura ejecutándose en una máquina específica?
+* Tiempo (CPU): ¿Cuánto tiempo dura ejecutándose en una máquina específica?
 
-Espacio(Disco/Memoria) ¿Cuánto espacio consume el programa?
+* Espacio(Disco/Memoria) ¿Cuánto espacio consume el programa?
 
-Otros: 
+* Otros: 
 
-Ancho de banda 
+* Ancho de banda 
 
-Dispositivos perifeŕicos
+* Dispositivos perifeŕicos
 
 Formas de saber cuál algoritmo es más eficiente
 
