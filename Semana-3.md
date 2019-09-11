@@ -2,15 +2,15 @@
 
 **Contenidos**
 
-Memory Management: Program level
+**Memory Management: Program level**
 
 Cuando un programa está en ejecución se llama proceso. La forma en que está cargado en memoria varía según el lenguaje en el que estamos trabajando.
 
-Memory Layout en C++
+**Memory Layout en C++**
 
 ![](https://1.bp.blogspot.com/--DbHJVG9YY8/XKBBfzMrwQI/AAAAAAAAAkY/b7AC1v1RZao5t5zqm7enpBuzbHcpTcuIACLcBGAs/s1600/memory%2B3.png)
 
-Stack
+**Stack**
 Sección del memory layout. Se comporta de forma LIFO.
 Está compuesta por un set de stack frames y cada uno de estos es una llamada a una función. Cuando llamamos a una función, se crea un nuevo stack frame y se inserta al stack; cuando se hace un return, se quita un stack frame.
 
@@ -24,7 +24,7 @@ Cada stack frame contiene al menos uno de estos:
 
 **El scope de las variables puede ayudar a entender cómo funciona el stack.**
 
-Heap 
+**Heap **
 
 Sección de un proceso de memory layout. No se gestiona automáticamente, hay que tener cuidado.
 Tenemos que interactuar directamente con el heap:
@@ -63,9 +63,11 @@ Ventajas y desventajes del Heap y Stack
 
 Heap
 ✔ El programador controla cuando asigna memoria
+
 ✔ El tamaño de la asignación de memoria es controlable
 
 ✘ Más trabajo porque el programador gestiona la memoria
+
 ✘ El programador puede provocar errores
 
 Stack 
@@ -74,6 +76,7 @@ Stack
 ✔ Evita daños colaterales
 
 ✘ Short lifetime: Solo existe en el scope del método
+
 ✘ No se puede comunicar entre quien hace el llamado y el método donde se crean las variables
 
 
@@ -84,6 +87,7 @@ Hay muchas cosas que solo se pueden hacer con punteros. Cuando una variable se c
 **Cualquier puntero toma el mismo espacio: un entero.**
 
 ¿Cuántos bytes necesito para almacenar un puntero? 
+
 Depende del lenguaje: 1 byte, 2 bytes, 4 bytes... Los que equivalgan a un entero en lenguaje. 
 
 
