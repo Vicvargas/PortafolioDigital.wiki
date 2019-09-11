@@ -149,9 +149,10 @@ El número define los buckets del hash.
 
 * Se toman los dígitos del centro.
 
-Método Truncado
+**Método Truncado**
 
 Ignora parte del key y usa el resto como índice.
+
 No necesita números sucesivos.
 
 **Método Folding**
@@ -204,7 +205,7 @@ Se tiene una celda inicial y una final, desde la inicial se hacen saltos hacia o
 Es ineficiente.
 Si hay un camino hacia la celda final, este algoritmo lo encontrará.
 
-Distance-First Search
+**Distance-First Search**
 
 Si me muevo en diagonal, tiene un costo de dos. This means a square tour.
 
