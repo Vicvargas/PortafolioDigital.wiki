@@ -7,40 +7,40 @@ Al inicio de la clase el profesor se encargó de leer y explicar las especificac
 
 **Contenidos**
 
-¿Qué es tiempo?
+**¿Qué es tiempo?**
 
 Tiempo de CPU; cuántas instrucciones ejecuto en x segundos.
 
-Velocidad de reloj
+**Velocidad de reloj**
 
 Frecuencia a la que corre el CPU (Hz).
 
-CPU Performance
+**CPU Performance**
 
-Ciclos por instrucción
+✮ Ciclos por instrucción
 
-Instrucción por ciclo/segundo
+✮ Instrucción por ciclo/segundo
 
-Instrucciones elementales vs instrucciones compuestas
+✮ Instrucciones elementales vs instrucciones compuestas
 
 
-Instrucciones elementales
+**Instrucciones elementales**
 
-Siempre toman el mismo tiempo y éste no depende del tamaño del input.
+* Siempre toman el mismo tiempo y éste no depende del tamaño del input.
 
-No interesa cuántos ciclos de reloj la instrucción necesita para ser ejecutada.
+* No interesa cuántos ciclos de reloj la instrucción necesita para ser ejecutada.
 
-T es una variable que denota el tiempo requerido para ejecutar la instrucción. Depende de la arquitectur y el hardware.
+* T es una variable que denota el tiempo requerido para ejecutar la instrucción. Depende de la arquitectur y el hardware.
 
 Instrucciones de tiempo constante
 
-❀ Aritméticas (+,-,/,%,^)
+❀  Aritméticas (+,-,/,%,^)
 
-❀ Operaciones de corrimiento (Bitwise) (<<,>>)
+❀  Operaciones de corrimiento (Bitwise) (<<,>>)
 
-❀ Logical operators (==, !=, and, or, ~)
+❀  Logical operators (==, !=, and, or, ~)
 
-❀ Jumps(return values, method, calls)
+❀  Jumps(return values, method, calls)
 
 ❀ Asignación de una variable o acceso a estructura indexada
 
@@ -83,11 +83,9 @@ Worst scenario: Resource usage at most.
 
 Average scenario: Average resource usage.
 
-Common orders of growth 
-
-Problemas comunes
-
 ![](https://sebasaldivia1992.files.wordpress.com/2013/12/33a03-orden-de-complejidad2.jpg?w=593)
+
+_Common orders of growth_
 
 **Problemas difíciles**
 
@@ -95,11 +93,11 @@ Problemas comunes
 
 N!
 
-Notación asintótica
+**Notación asintótica**
 
 Cómo el tiempo de ejecución crece cuando crece el input.
 
-Analizar la función
+**Analizar la función**
 
 Captura el comportamimento de todos los algoritmos con input grandes.
 
@@ -143,13 +141,13 @@ El número define los buckets del hash.
 
 **Mid-Square Method**
 
-Elevar a la 2 el key value.
+* Elevar a la 2 el key value.
 
-Toma los dígitos r del resultado.
+* Toma los dígitos r del resultado.
 
-Da un valor entre 0 y (2^r) -1.
+* Da un valor entre 0 y (2^r) -1.
 
-Se toman los dígitos del centro.
+* Se toman los dígitos del centro.
 
 Método Truncado
 
