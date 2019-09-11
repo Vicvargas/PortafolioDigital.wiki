@@ -42,6 +42,9 @@ Características:
 
 ❆ **Memoria virtual:** La memoria virtual se divide en páginas, las cuales son unidades de tamaño del espacio de direcciones virtuales. Las direcciones se asocian a memoria física, pero no necesariamente están en memoria para poder ejecutar el programa. Los programas hacen referencia a las direcciones virtuales; cuando no hay memoria virtual, la memoria se envía a la Memory Management Unity, la cual convierte direcciones de memoria virtuales en direcciones físicas.
 
+**Tarea Moral**
+Investigar qué es heap, stack, pointers, references.
+
 
 **Jueves 01/08/19**
 
