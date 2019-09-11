@@ -17,7 +17,9 @@ Frecuencia a la que corre el CPU (Hz).
 CPU Performance
 
 Ciclos por instrucción
+
 Instrucción por ciclo/segundo
+
 Instrucciones elementales vs instrucciones compuestas
 
 
@@ -32,20 +34,29 @@ T es una variable que denota el tiempo requerido para ejecutar la instrucción. 
 Instrucciones de tiempo constante
 
 Aritméticas (+,-,/,%,^)
+
 Operaciones de corrimiento (Bitwise) (<<,>>)
+
 Logical operators (==, !=, and, or, ~)
+
 Jumps(return values, method, calls)
+
 Asignación de una variable o acceso a estructura indexada
 
 Time Complexity Example 
 
 boolean search(int arr[], int n){
+
 boolean flag = false; //una declaración más una asignación = 2T
 
 for(int i = 0; i<n, i++,){ //una declaración más asignación = 2T
+
                           //una comparación = 1T
+
                          //un incremento = 1T
+
   if(arr[i] == num){ //una comparación = 1T 
+
                     //acceso a una estructura indexada = 1T
 
 
@@ -55,6 +66,7 @@ break; //un jump = 1T
 } }
 
 En el if, se saca la complejidad de la condición y del else, la que sea mayor se la sumo al if.
+
 Total time: 2T + N(StatementsT + T) + (N-1) T
 
 **Clase de reposición**
@@ -62,7 +74,9 @@ Total time: 2T + N(StatementsT + T) + (N-1) T
 **Best, Worst and Average**
 
 Best scenario: Resource usage at least.
+
 Worst scenario: Resource usage at most.
+
 Average scenario: Average resource usage.
 
 Common orders of growth 
@@ -171,25 +185,27 @@ Problemas: HashTable pequeña y muchos keys.
 **Pathfinding**
 
 Finds the shortest route between two points.
+
 Used to solve mazes.
+
 It's based on Dijkstra algorithm.
 
 We can abstract its functionality by saying it is an algorithm that explores the adjacent nodes and selecting the closest. Usually implemented as am algorithm based on a matrix.
 
 Forma más simple de aplicarlo: Que no hayan obstáculos.
 
-Random Bouncing
+**Random Bouncing**
 
 Algorithm will have stupid behavior.
 
 Tries to go directly to the goal, if find an obstacle, se mueve en una posición random.
 
-Object Tracing
+**Object Tracing**
 
 Maze solving strategy.
 Trata de bordear la pared hasta poder pasar hacia la meta.
 
-Bread-First Search
+**Bread-First Search**
 
 Based on graphs search
 Se tiene una celda inicial y una final, desde la inicial se hacen saltos hacia otras celdas. 
@@ -200,18 +216,23 @@ Distance-First Search
 
 Si me muevo en diagonal, tiene un costo de dos. This means a square tour.
 
-Better heuristic pathfinding
+**Better heuristic pathfinding**
 
 Based on the closest distance to the target. The algorithm will make a better decision, will process fewer cells, take less time to perform the calculation and you will get a much smarter route
 
 This algorithm maybe doesn't find the optimal path. Trata de tomar una mejor decisión en lugar de hacerlo como una onda expansiva. Reduce la cantidad de celdas que estoy revisando. Se calcula en menor tiempo.
 
-A*
+**A***
 
 Preciso
+
 Rápido
+
 Uno de los más comunes en videojuegos
+
 Demasiado configurable según el contexto
+
+**Funcionamiento**
 
 Se agrega el punto inicial a un openlist. Chequeo las celdas adyacentes al punto que acabo de agregar al openlist y los agrego, guardo el punto inicial como el padre. Remuevo la celda que acabo de agregar y la agrego al closedlist. Decisión: Tomar uno de los que quedaron en el open list y así iterativamente. 
 
