@@ -7,7 +7,7 @@ Realizamos una actividad en grupos de tres personas formados por el profesor en 
 
 **Contenidos**
 
-**Tema: Gestión de Memoria **
+**Tema: Gestión de Memoria**
 
 ¿Qué es un sistema operativo? 
 
