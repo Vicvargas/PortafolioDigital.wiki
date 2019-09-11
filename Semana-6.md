@@ -8,6 +8,7 @@ Al inicio de la clase el profesor se encargó de leer y explicar las especificac
 **Contenidos**
 
 ¿Qué es tiempo?
+
 Tiempo de CPU; cuántas instrucciones ejecuto en x segundos.
 
 Velocidad de reloj
