@@ -1,4 +1,4 @@
-**Jueves 13/08/19**
+**Martes 13/08/19**
 
 ¿Cuál es el punto de especificar un tipo al puntero?
 Da una pista para saver el tipo de la variable a la que apunta. Ayuda a chequear errores y para saber cuántos bytes hay que leer.
