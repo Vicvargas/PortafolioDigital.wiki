@@ -117,7 +117,7 @@ Depende del lenguaje: 1 byte, 2 bytes, 4 bytes... Los que equivalgan a un entero
 
 **Tarea Moral**
 
-Investigar qué pasa con el stack frame durante la recursividad.
+Investigar qué pasa con el stack durante la recursividad.
 
 
 
