@@ -42,7 +42,7 @@ Frecuencia a la que corre el CPU (Hz).
 
     ❀   Jumps(return values, method, calls)
 
- ❀   Asignación de una variable o acceso a estructura indexada
+    ❀   Asignación de una variable o acceso a estructura indexada
 
 Time Complexity Example 
 
