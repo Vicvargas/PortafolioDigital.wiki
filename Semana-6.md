@@ -213,7 +213,7 @@ Rápido
 Uno de los más comunes en videojuegos
 Demasiado configurable según el contexto
 
-Se agRega el punto inicial a un openlist. Chequeo las celdas adyacentes al punto que acabo de agregar al openlist y los agrego, guardo el punto inicial como el padre. Remuevo la celda que acabo de agregar y la agrego al closedlist. Decisión: Tomar uno de los que quedaron en el open list y así iterativamente. 
+Se agrega el punto inicial a un openlist. Chequeo las celdas adyacentes al punto que acabo de agregar al openlist y los agrego, guardo el punto inicial como el padre. Remuevo la celda que acabo de agregar y la agrego al closedlist. Decisión: Tomar uno de los que quedaron en el open list y así iterativamente. 
 
 Yo calculo un costo asociado a cada celda:
 
@@ -238,6 +238,8 @@ Cálculo de G
 Costo de movimiento horizontal: 10
 Costo de movimiento diagonal: 14
 
+
+![](https://i.imgur.com/QFho0hx.png)
 
 
                       
