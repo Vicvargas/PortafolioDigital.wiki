@@ -101,6 +101,8 @@ La variable no crece dinámicamente.
 
 ✘ No se puede comunicar entre quien hace el llamado y el método donde se crean las variables
 
+![](https://image.slidesharecdn.com/functionswithheapandstack-140328021940-phpapp02/95/functions-with-heap-and-stack-25-638.jpg?cb=1395977550)
+
 
 **Punteros** ☠ 
 
