@@ -33,15 +33,15 @@ T es una variable que denota el tiempo requerido para ejecutar la instrucción. 
 
 Instrucciones de tiempo constante
 
-Aritméticas (+,-,/,%,^)
+❀ Aritméticas (+,-,/,%,^)
 
-Operaciones de corrimiento (Bitwise) (<<,>>)
+❀ Operaciones de corrimiento (Bitwise) (<<,>>)
 
-Logical operators (==, !=, and, or, ~)
+❀ Logical operators (==, !=, and, or, ~)
 
-Jumps(return values, method, calls)
+❀ Jumps(return values, method, calls)
 
-Asignación de una variable o acceso a estructura indexada
+❀ Asignación de una variable o acceso a estructura indexada
 
 Time Complexity Example 
 
@@ -86,19 +86,9 @@ Common orders of growth
 
 Problemas comunes
 
-l 
+![](https://sebasaldivia1992.files.wordpress.com/2013/12/33a03-orden-de-complejidad2.jpg?w=593)
 
-logN
-
-N
-
-NlogN
-
-N^2
-
-N^3
-
-Problemas difíciles
+**Problemas difíciles**
 
 2^N
 
