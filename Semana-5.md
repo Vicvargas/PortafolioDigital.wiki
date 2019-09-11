@@ -24,7 +24,7 @@ En C++ existen new y delete que son equivalentes a malloc en C++.
 
 **Tarea moral**
 
-Aprender qué el operador ->.
+Aprender qué hace el operador ->.
 
 **Garbage collector:** Hace un mapeo de todas las referencias en el heap.
 Tiene dos fases:
