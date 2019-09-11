@@ -157,11 +157,11 @@ No necesita números sucesivos.
 
 **Método Folding**
 
-**Divide la key en partes.**
+* Divide la key en partes.
 
-**Combina las partes.**
+* Combina las partes.
 
-**Por ejemplo, dividir un número de 8 dígitos en grupos de 3 y sumar los grupos.**
+* Por ejemplo, dividir un número de 8 dígitos en grupos de 3 y sumar los grupos.
 
 ¿Cuál es el problema del Hash?
 
@@ -240,7 +240,7 @@ H: Costo estimado de moverse desde cualquier celda de la matriz hacia el punto q
 
 Tenemos que elegir la celda que tenga el menor F del openlist. 
 
-¿Cómo calcular H?
+**¿Cómo calcular H?**
 
 Distancia de Manhattan
 
@@ -249,7 +249,7 @@ dy = abd(targety - currenty)
 
 El valor de H se calcula una única vez para todas las celdas.
 
-Cálculo de G
+**Cálculo de G**
 
 Costo de movimiento horizontal: 10
 Costo de movimiento diagonal: 14
