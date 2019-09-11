@@ -50,6 +50,7 @@ boolean search(int arr[], int n){
 boolean flag = false; //una declaración más una asignación = 2T
 
 for(int i = 0; i<n, i++,){ 
+
                            //una declaración más asignación = 2T
 
                           //una comparación = 1T
