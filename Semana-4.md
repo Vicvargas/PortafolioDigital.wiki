@@ -29,6 +29,8 @@ Hacer una copia de la referencia, no de la data.
 
 Hace una copia de la data. Se usan las instrucciones memcpy o strcpy.
 
+![](https://i0.wp.com/taaism.com/tech/wp-content/uploads/2016/02/Shallow_Deep_Copy.png?resize=793%2C470)
+
 
 **Jueves 15/08/19**
 
