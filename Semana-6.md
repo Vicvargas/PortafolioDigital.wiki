@@ -157,11 +157,11 @@ No necesita números sucesivos.
 
 **Método Folding**
 
-Divide la key en partes.
+**Divide la key en partes.**
 
-Combina las partes.
+**Combina las partes.**
 
-Por ejemplo, dividir un número de 8 dígitos en grupos de 3 y sumar los grupos.
+**Por ejemplo, dividir un número de 8 dígitos en grupos de 3 y sumar los grupos.**
 
 ¿Cuál es el problema del Hash?
 
@@ -177,28 +177,28 @@ Problemas: HashTable pequeña y muchos keys.
 
 **Pathfinding**
 
-Encuentra la ruta más corta.
+* Encuentra la ruta más corta.
 
-Usado para resolver laberintos.
+* Usado para resolver laberintos.
 
-Basado en el algoritmo de Dikjstra.
+* Basado en el algoritmo de Dikjstra.
 
-Podemos decir que su funcionalidad es explorar nodos adyacentes y seleccionando los más cercanos. Usualmente se implementa como un algoritmo basado en una matriz.
+* Podemos decir que su funcionalidad es explorar nodos adyacentes y seleccionando los más cercanos. Usualmente se implementa como un algoritmo basado en una matriz.
 
 
 Forma más simple de aplicarlo: Que no hayan obstáculos.
 
 **Random Bouncing**
 
-Este algoritmo tendrá un comportamiento tonto.
+* Este algoritmo tendrá un comportamiento tonto.
 
-Trata de ir directamente a la meta, si encuentra un obstáculo, se mueve en una posición random.
+* Trata de ir directamente a la meta, si encuentra un obstáculo, se mueve en una posición random.
 
 **Object Tracing**
 
-Estrategia para resolver laberintos
+* Estrategia para resolver laberintos
 
-Trata de bordear la pared hasta poder pasar hacia la meta.
+* Trata de bordear la pared hasta poder pasar hacia la meta.
 
 **Bread-First Search**
 
