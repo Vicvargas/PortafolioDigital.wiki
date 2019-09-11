@@ -9,7 +9,7 @@ Normalmente usamos punteros para lidiar con variables en el heap, pero también 
 
 Para obtener el valor al que apunta el puntero es *. Cuando inicializo un puntero se le asigna un "bad value", o sea, una random adress. 
 
-**RECORDAR SIEMPRE INICIALIZAR LOS PUNTEROS **
+**RECORDAR SIEMPRE INICIALIZAR LOS PUNTEROS**
 
 Un puntero puede apuntar a NULL, o sea, dirección de memoria 0. Desreferenciar un puntero a NULL causa un runtime error.
 
