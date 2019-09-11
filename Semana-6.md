@@ -68,15 +68,23 @@ Average scenario: Average resource usage.
 Common orders of growth 
 
 Problemas comunes
+
 l 
+
 logN
+
 N
+
 NlogN
+
 N^2
+
 N^3
 
 Problemas difíciles
+
 2^N
+
 N!
 
 Notación asintótica
@@ -91,36 +99,41 @@ Big O se utiliza para medir la complejidad de un programa.
 
 **Algoritmos de Búsqueda**
 
-Búsqueda Secuencial 
+**Búsqueda Secuencial** 
 
 Es el más simple.
+
 Usado para buscar elemento en el medio del array.
+
 Complejidad O(n).
 
-Búsqueda Binaria
+**Búsqueda Binaria**
 
 Compara el input con el elemento en el medio del array.
+
 Si el input hace match, retorna el índice al elemento. De otra manera, parte el array y así lo trabaja. 
+
 Complejidad O(logN)
 
 Búsqueda por interpolación
 
 Trata de calcular un mejor medio.
+
 Complejidad O(n).
 
 Fórmula: middle = low + ((number - array[low])*(high - low) / (array[high] - array[low]));
 
-Hashing
+**Hashing**
 
 Permite mapear un conjunto grande de datos. Permite convertir una llave en un índice. Cada bucket (slot) en el hash table tiene asignado un set de datos. Puede mapear varias keys al mismo índice.
 
-Aritmética Modular
+**Aritmética Modular**
 
 ELegir un número primo.
 
 El número define los buckets del hash.
 
-Mid-Square Method
+**Mid-Square Method**
 
 Elevar a la 2 el key value.
 
@@ -135,10 +148,12 @@ Método Truncado
 Ignora parte del key y usa el resto como índice.
 No necesita números sucesivos.
 
-Método Folding
+**Método Folding**
 
 Divide la key en partes.
+
 Combina las partes.
+
 Por ejemplo, dividir un número de 8 dígitos en grupos de 3 y sumar los grupos.
 
 ¿Cuál es el problema del Hash?
