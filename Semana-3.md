@@ -71,6 +71,7 @@ Heap
 ✘ El programador puede provocar errores
 
 Stack 
+
 ✔ Las variables dependen de la ejecución del método
 ✔ Eficiente en tiempo y espacio
 ✔ Evita daños colaterales
