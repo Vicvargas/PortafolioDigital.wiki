@@ -62,7 +62,8 @@ for(int i = 0; i<n, i++,){
                     //acceso a una estructura indexada = 1T
 
 
-break; //un jump = 1T
+break; 
+           //un jump = 1T
 }
 
 } }
