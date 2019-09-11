@@ -238,8 +238,7 @@ Cálculo de G
 Costo de movimiento horizontal: 10
 Costo de movimiento diagonal: 14
 
-
-![](https://i.imgur.com/QFho0hx.png)
+![](https://i.imgur.com/8F5c342.png)
 
 
                       
