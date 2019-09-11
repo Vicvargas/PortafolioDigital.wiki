@@ -11,6 +11,7 @@ Cuando un programa está en ejecución se llama proceso. La forma en que está c
 ![](https://1.bp.blogspot.com/--DbHJVG9YY8/XKBBfzMrwQI/AAAAAAAAAkY/b7AC1v1RZao5t5zqm7enpBuzbHcpTcuIACLcBGAs/s1600/memory%2B3.png)
 
 **Stack**
+
 Sección del memory layout. Se comporta de forma LIFO.
 Está compuesta por un set de stack frames y cada uno de estos es una llamada a una función. Cuando llamamos a una función, se crea un nuevo stack frame y se inserta al stack; cuando se hace un return, se quita un stack frame.
 
@@ -113,6 +114,10 @@ Hay muchas cosas que solo se pueden hacer con punteros. Cuando una variable se c
 ¿Cuántos bytes necesito para almacenar un puntero? 
 
 Depende del lenguaje: 1 byte, 2 bytes, 4 bytes... Los que equivalgan a un entero en lenguaje. 
+
+**Tarea Moral**
+
+Investigar qué pasa con el stack frame durante la recursividad.
 
 
 
