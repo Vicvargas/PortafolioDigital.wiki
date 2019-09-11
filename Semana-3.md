@@ -14,12 +14,18 @@ Cuando un programa está en ejecución se llama proceso. La forma en que está c
 Sección del memory layout. Se comporta de forma LIFO.
 Está compuesta por un set de stack frames y cada uno de estos es una llamada a una función. Cuando llamamos a una función, se crea un nuevo stack frame y se inserta al stack; cuando se hace un return, se quita un stack frame.
 
-Cada stack frame contiene al menos uno de estos:
+Cada stack frame contiene al menos uno de estos
+
 * Variables dentro del método o función a llamar (variables automáticas).
+
 * Línea de la función llamando (dónde hacer el return).
+
 * Parámetros de la función que estoy llamando.
+
 * El stack gestiona la memoria por usted. Es transparente.
+
 * Cuando un stack frame sale del stack, todo el almacenamiento se libera automáticamente.
+
 * Hay un límite conocido en el tamaño de las variables.
 
 **El scope de las variables puede ayudar a entender cómo funciona el stack.**
