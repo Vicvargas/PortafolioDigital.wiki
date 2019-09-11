@@ -30,7 +30,7 @@ Cada stack frame contiene al menos uno de estos
 
 **El scope de las variables puede ayudar a entender cómo funciona el stack.**
 
-**Heap **
+**Heap**
 
 Sección de un proceso de memory layout. No se gestiona automáticamente, hay que tener cuidado.
 
@@ -75,9 +75,9 @@ No necesito que se ejecuten fuera de un método.
 
 La variable no crece dinámicamente.
 
-Ventajas y desventajes del Heap y Stack 
+**Ventajas y desventajes del Heap y Stack **
 
-Heap
+**Heap**
 
 ✔ El programador controla cuando asigna memoria
 
@@ -87,7 +87,7 @@ Heap
 
 ✘ El programador puede provocar errores
 
-Stack 
+**Stack** 
 
 ✔ Las variables dependen de la ejecución del método
 
