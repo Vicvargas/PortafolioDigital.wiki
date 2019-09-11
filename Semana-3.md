@@ -27,9 +27,13 @@ Cada stack frame contiene al menos uno de estos:
 **Heap **
 
 Sección de un proceso de memory layout. No se gestiona automáticamente, hay que tener cuidado.
+
 Tenemos que interactuar directamente con el heap:
+
 Allocate memory (asignar)
+
 Deallocate/ free memory
+
 Resize memory 
 
 ¿Cómo interactuar con el heap?
@@ -73,8 +77,11 @@ Heap
 Stack 
 
 ✔ Las variables dependen de la ejecución del método
+
 ✔ Eficiente en tiempo y espacio
+
 ✔ Evita daños colaterales
+
 
 ✘ Short lifetime: Solo existe en el scope del método
 
