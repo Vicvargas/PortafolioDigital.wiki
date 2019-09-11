@@ -256,7 +256,7 @@ Costo de movimiento diagonal: 14
 
 **Actividad**
 
-Realizamos en parejas una actividad en la que hicimos un algoritmo A* sobre una matriz 10x10 en clase, debíamos terminarlo y también traerlo sin resolver para la siguiente clase. En la siguiente clase hicimos intercambio de algoritmos entre las parejas y resolvimos el que nos tocó a cada uno, luego, una persona de cada pareja debía verificar si lo que hizo la persona resolviendo su algoritmo era correcto.
+Realizamos en parejas una actividad en la que hicimos un algoritmo A* sobre una matriz 10x10 en clase, debíamos terminarlo y también traerlo sin resolver para la siguiente clase. 
 
 ![](https://i.imgur.com/8F5c342.png)
 
