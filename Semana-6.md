@@ -83,7 +83,7 @@ Worst scenario: Resource usage at most.
 
 Average scenario: Average resource usage.
 
-![](https://sebasaldivia1992.files.wordpress.com/2013/12/33a03-orden-de-complejidad2.jpg?w=593)
+![](https://i.stack.imgur.com/inOnH.png)
 
 _Common orders of growth_
 
