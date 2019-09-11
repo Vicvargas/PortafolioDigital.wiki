@@ -99,23 +99,23 @@ Un algoritmo es:
 
 * Dispositivos perifeŕicos
 
-Formas de saber cuál algoritmo es más eficiente
+**Formas de saber cuál algoritmo es más eficiente**
 
-Empírica: Benchmark. Hago un zip y veo cual archivo ocupa menos espacio.
+**Empírica: Benchmark. Hago un zip y veo cual archivo ocupa menos espacio.**
 
-Simulacional: Probar cuando la carpeta tiene x dato. Pero lo malo es que no se puede probar con todas las 
-posibilidades. 
+**Simulacional: Probar cuando la carpeta tiene x dato. Pero lo malo es que no se puede probar con todas las **
+**posibilidades. **
 
-Analítico: Modelo matemático (tiempo y espacio).
+**Analítico: Modelo matemático (tiempo y espacio).**
 
-Complejidad Computacional 
+**Complejidad Computacional** 
 
 Clasifica el tiempo que toma un algoritmo.
 
-Representa un algoritmo en función del tamaño del input.
+✹    Representa un algoritmo en función del tamaño del input.
 
-Se enfoca en operaciones dominantes (primitivas)
+✹    Se enfoca en operaciones dominantes (primitivas)
 
-Es estimado por conteo de instrucciones elementales.
+✹    Es estimado por conteo de instrucciones elementales.
 
-Se analiza la tasa de crecimiento de la función.
+✹    Se analiza la tasa de crecimiento de la función.
