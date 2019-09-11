@@ -13,7 +13,7 @@ Para obtener el valor al que apunta el puntero es *. Cuando inicializo un punter
 
 Un puntero puede apuntar a NULL, o sea, dirección de memoria 0. Desreferenciar un puntero a NULL causa un runtime error.
 
-**Operador ***
+**Operador 5**
 
 Devuelve el valor al que apunta el puntero. Lo que hace es desreferenciar un puntero.
 
