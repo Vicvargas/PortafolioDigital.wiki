@@ -39,7 +39,15 @@ Todos los discos rotan de forma sincronizada.
 * El total del espacio disponible es ((número de discos -1) * size of smallest drive).
 * Entre más drives usemos, más eficiente será el array de discos.
 * Redundante significa que es capaz de reponerse ante un fallo de disco, pero voy a tener que estar reconstruyendo la información para poderla mostrar.
-* Uses XOR to rebuild data and creates the parity strings.
+* Uses XOR to rebuild data and creates the parity strings. (O exclusivo)
+* Se le aplica XOR a los discos que quedan vivos.
+
+
+**RAID 6** 
+
+Stripping a nivel de bloque.
+Doble distribución de paridad.
+Fault tolerance up to failed disks.
 
 
 
