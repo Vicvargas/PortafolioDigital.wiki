@@ -45,9 +45,9 @@ Todos los discos rotan de forma sincronizada.
 
 **RAID 6** 
 
-**Stripping a nivel de bloque.**
-**Doble distribución de paridad.**
-**Fault tolerance up to failed disks.**
+* Stripping a nivel de bloque.
+* Doble distribución de paridad.
+* Fault tolerance up to failed disks.
 
 
 
