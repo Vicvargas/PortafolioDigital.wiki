@@ -110,5 +110,5 @@ i-Nodes: Asocian cada archivo con una estructura de dato la cual enlista los atr
 
 Su principal ventaja es que necesita estar en memoria solamente cuando el archivo está abierto. Voy cargando por bloques la información, un ejemplo es Word que va cargando la información a medida que hago scroll.
 
-               
+Tarea moral: Revisar qué son los i-nodos y cómo funcionan.               
 
