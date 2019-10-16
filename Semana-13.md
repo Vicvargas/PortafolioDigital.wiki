@@ -44,6 +44,53 @@ Acceso random: Poder acceder a cualquier parte del sistema de archivos sin recor
 * Disco: Permanent storage.
 * Bloque: Smallest writable unit by a disk or FS.
 * Partición: Subset of blocks.
+* Volumen:Nombre que se le da a la colección de bloques.
+* Superbloque: Donde el file system almacena la información crítica.
+
+La abstracción de lo que está almacenado en un disco duro puede verse como una matriz. 
+
+
+**Archivos**
+
+Abstracción que provee una forma de almacenar inbformación. Permite ocultar al usuario el detalle de cómo y dónde está guardada la información y cómo funcionan los discos.
+
+**Estructura de los archivos**
+
+**Existen 3 formas comunes para estructurar una archivo:**
+
+* Byte de secuencia: Un archivo es solo una secuencia de bytes sin estructura. El SO no sabe o no l eimporta lo que hay en el archivo, todo lo que ve son bytes. Cualquier significado tiene que ser establecido por programas de nivel de usuario. Provee máxima flexibilidad. Estos archivos se llamaban archivos planos. UNIX y Windows 98 usan este enfoque.
+
+* Récord de tamaños fijos: Un archivo es un conjunto de bloques o récords con tamaño fijo y una estructura interna. Con la operación de lectura retorna un bloque completo y cuando escribo, también se escribe un bloque completo. Usado en mainframe/midrange operando sistemas. 
+
+* Tree of records: Consiste en un árbol en el que los bloques o los récords no son necesariamente del mismo tamaño. Cada record tiene un key para permititr una búsqueda indexada rápida. Permite mejorar el rendimiento en cuanto a las búsquedas.
+
+**Tipos de archivos:**
+
+* Archivos regulares: Contienen información del usuario (Word, Excel...).
+
+* Directorios: Sistemas de archivos que permiten mantener la estructura del file system. 
+
+* Especiales de caracteres: Relacionados con input/output. Usados para gestionar o interactuar con dispositivos como impresoras, terminales y redes.
+
+* Archivos binarios: Archivos de los programas ejectuables.
+
+
+**Existen dos formas de acceder a la información de los archivos:**
+
+* Acceso secuencial: Un proceso solo podía leer los bytes o records de un archivo en orden, empezando desde el inicio. Era de esta forma porque usábamos cintas magnéticas. Una vez incorporados los discos duros, se implementó el random access, que permitía acceder a las partes del archivo que queríamos.
+
+Un archivo almacena metadata.
+
+Directorio: Special files used to keep track of files. The simplest form of directory system is having one directory ontaining all files. 
+Having al files in a single directory was not useful for general applications.
+A hierarchical directory system allowed to have as many directories as needed grouped in a suitable way.
+
+**Layout**
+
+File systems arestored on disks. El sector 0 del disco se llama Master Boot Record (MBR) es usado ára bootear la computadora. Al final del MBR se encuentra la tabla de partición. Esta tabla dice cuáles tienen sistemas operativos o cuáles son especiales para almacenar datos.
+
+![](https://gcallah.github.io/OperatingSystems/graphics/FileSystemLayout.PNG)
+
 
 
 
