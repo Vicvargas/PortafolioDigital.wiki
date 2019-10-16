@@ -91,7 +91,24 @@ File systems arestored on disks. El sector 0 del disco se llama Master Boot Reco
 
 ![](https://gcallah.github.io/OperatingSystems/graphics/FileSystemLayout.PNG)
 
+I-nodes: Almacenan la metadata de cada archivo.
 
+¿Cómo saber cuáles bloques pertenecen a cada archivo?
 
+Asignación contigua: Todos los bloques de un archivo están físicamente uno a la par del otro. Su principal problema es la fragmentación porque voy a tener que desfragmentar el disco cada cierto tiempo.
 
+Asignación mediante lista enlazada: Mantener cada archivo como si fuera una lista enlazada de bloques de disco. La información no esytá contigua en el disco. Yo tengo un bloque y digo cual es el siguiente bloque. Estamos ganando en cómo estructuramos la información porque no hay que desfragmentar, pero pierdo el acceso random. Tengo que recorrer la lista.
+
+i-Nodes: Asocian cada archivo con una estructura de dato la cual enlista los atributos y direcciones de disco del bloque de archivos. Aprovecho las ventajas de las anteriores porque permito referenciar a otros bloques y tengo acceso secuencial para poder almacenar archivos de mayor información. 
+
+![](https://qph.fs.quoracdn.net/main-qimg-db2146bf7517f4316d54925076137f4b.webp)
+
+15 punteros: 12 punteros a bloques de data.
+13 indirect block, block containing pointers to data blocks
+14 doubly indirect data-blocks (128 pointers)
+15 triply indirect data-blocks
+
+Su principal ventaja es que necesita estar en memoria solamente cuando el archivo está abierto. Voy cargando por bloques la información, un ejemplo es Word que va cargando la información a medida que hago scroll.
+
+               
 
