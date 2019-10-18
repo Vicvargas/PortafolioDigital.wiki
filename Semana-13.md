@@ -1,4 +1,4 @@
-**15/10/19**
+** Martes 15/10/19**
 
 **RAID 10**
 
@@ -111,4 +111,46 @@ i-Nodes: Asocian cada archivo con una estructura de dato la cual enlista los atr
 Su principal ventaja es que necesita estar en memoria solamente cuando el archivo está abierto. Voy cargando por bloques la información, un ejemplo es Word que va cargando la información a medida que hago scroll.
 
 Tarea moral: Revisar qué son los i-nodos y cómo funcionan.               
+
+
+**Jueves 17/10/19**
+
+**Algoritmos de compresión**
+
+Lo que se busca es reducir la cantidad de bits que tenía la información original mediante de su codificación. El proceso de reducir el tamaño de la data se llama compresión. 
+
+**Compresión sin pérdida:** Elimina datos redundantes pero no elimina información. Puede descomprimir la información y voy a tener la información original.
+
+**Compresión con pérdida:** No puedo obtener la representación original sino una aproximación. La información original no puede ser regenerada a partir de la sequencia comprimida. Cuando usamos algoritmos con pérdida al fin y al cabo lo que usamos es métodos que tratan de hacer aproximaciones a la información original pero no lo va a lograr al 100%. la tecnología de compresión que están bien diseñada generalmente reduce los tamaños de los archivos significativamente antes que la degradación sea notada por el usuario. Es comúnmente usada en archivos de multimedia como audio, video e imágenes, especialmente en streaming. 
+
+**¿Por qué es importante la compresión?**
+
+La compresión es importante porque ayuda a reducir la cantidad de recursos como espacio de almacenamiento o capacidad de transmisión. 
+
+Algoritmos sin pérdida
+
+Estos permiten que la data asea recuperada a aprtir de la data comprimida. 
+
+Huffmann Code
+
+David H. desarrolló este algoritmo como estudiante en el MIT en 1950. 
+Es probablemente el algoritmo que más ha prevalecido.
+
+La idea es asignar códigos binarios lo más cortos posibles a aquellos caracteres que se presentan más frecuentemente en la data. A los símbolos menos frecuentes se le asignan códigos más largos. 
+Construye un árbol binario, el cual es usado para asignar códigos a los símbolos.
+A first pass on the compresed data is performed to obtain the staticstics of symbols.
+
+Symbols are arranged in a list according to its probability. This ordered list symbols are the initial node to tree construction. 
+
+1. Si la lista solo contiene un nodo, terminamos.
+2. Si no, seleccionamos los primeros nodos de la lista con la menor probabilidad de que aparezca. 
+Un nuevo nodo es creado a partir de la información de los nodos primeros de la lista. Sumo la cantidad de apariciones de los dos caracteres que estoy tomando y sumo la cantidad de caracteres que tienen los dos.
+El nuevo nodo es agregado a la lista enlazada, con el valor de probabilidad igual a la suma. 
+
+
+Huffman Code: Decompression
+
+
+
+
 
