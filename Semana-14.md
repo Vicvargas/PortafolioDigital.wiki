@@ -21,7 +21,11 @@ Funcionalidad:
  9 10 A ABCE
 
 
+**LZW**
 
+Es sin pèrdida desarrollado por Terry Welch. La clave es crear sobre la marcha y de forma automàtica un diccionario de canedas que se encuentran dentro del archivo a comprimir. 
+
+Utilizado en el programa Compress. Procesamiento de imàgenes GIF. En textos largos comprme hasta la mitad. 
 
 
 
