@@ -33,5 +33,7 @@ WHERE id = < valor >
 **Para consultar: **
 
 SELECT * FROM < tablename >
+
 SELECT * FROM < tablename > WHERE columna = ' ' 
+
 SELECT campo1, campo2 FROM < tablename > WHERE columna = ' '
