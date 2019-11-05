@@ -17,5 +17,5 @@ Si el tipo de dato es otro aparte de varchar entonces no se ponen las comillas.
 
 Para eliminar:
 
-DELETE FROM <tablename>
+DELETE FROM < tablename >
 WHERE nombrecolumna = 'data'
