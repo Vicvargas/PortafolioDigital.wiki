@@ -27,4 +27,5 @@ WHERE nombrecolumna = 'data'
 UPDATE < tablename >
 
 Set < campo1 > = ' '
+
 WHERE id = < valor >
