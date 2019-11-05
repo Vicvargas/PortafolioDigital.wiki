@@ -3,13 +3,14 @@
 
 **Script para insertar datos en MySQL:**
 
-INSERT INTO <tablename>
+INSERT INTO < tablename >
 
 (campo1, campo3, campo4, campo1, campo6)
 
 VALUES
 
 (' ', ' ', ' ', ' ', ' ',),
+
 (' ', ' ', ' ', ' ', ' ')
 
 Si el tipo de dato es otro aparte de varchar entonces no se ponen las comillas.
