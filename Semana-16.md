@@ -20,3 +20,11 @@ Si el tipo de dato es otro aparte de varchar entonces no se ponen las comillas.
 DELETE FROM < tablename >
 
 WHERE nombrecolumna = 'data'
+
+
+**Para actualizar:**
+
+UPDATE < tablename >
+
+Set < campo1 > = ' '
+WHERE id = < valor >
