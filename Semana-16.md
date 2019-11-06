@@ -46,7 +46,7 @@ SELECT *
 
 FROM Estudiante E  // Ahora la tabla estudiante la llamamos como E
 
-WHERE E.nombre LIKE '%A'
+WHERE E.nombre LIKE '%A' // Los que terminan en A
 
 
 SELECT E.carnet, N.idCurso, N.nota 
