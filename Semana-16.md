@@ -44,5 +44,6 @@ SELECT nombre, edad FROM Estudiante WHERE carnet = 2017080238
 
 SELECT *
 
-FROM Estudiante E
+FROM Estudiante E  // Ahora la tabla estudiante la llamamos como E
+
 WHERE E.nombre LIKE '%A'
