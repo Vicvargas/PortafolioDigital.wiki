@@ -52,6 +52,8 @@ WHERE E.nombre LIKE '%A'
 SELECT E.carnet, N.idCurso, N.nota 
 
 FROM Estudiante E
+
 INNER JOIN Notes N ON E.carnet = N.carnet
+
 WHERE E.carnet IN (2017097147, 2017080238)
 
