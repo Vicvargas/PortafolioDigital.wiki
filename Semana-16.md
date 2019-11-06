@@ -37,3 +37,12 @@ SELECT * FROM < tablename >
 SELECT * FROM < tablename > WHERE columna = ' ' 
 
 SELECT campo1, campo2 FROM < tablename > WHERE columna = ' '
+
+SELECT * FROM Estudiante 
+SELECT * FROM Curso1 WHERE idCurso = 'MA1102'
+SELECT nombre, edad FROM Estudiante WHERE carnet = 2017080238
+
+SELECT *
+
+FROM Estudiante E
+WHERE E.nombre LIKE '%A'
