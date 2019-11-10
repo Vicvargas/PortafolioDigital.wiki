@@ -119,6 +119,12 @@ Depende del lenguaje: 1 byte, 2 bytes, 4 bytes... Los que equivalgan a un entero
 
 Investigar qué pasa con el stack durante la recursividad.
 
+¿Qué pasa con el stack durante la recursividad?
+
+Cada vez que ocurre una llamada recursiva se crea un nuevo stack frame.
+
+![](https://miro.medium.com/max/1854/1*hmEHkEhWWZHJQFN7CAeYpw.png)
+
 
 
 **Jueves 08/08/19**
