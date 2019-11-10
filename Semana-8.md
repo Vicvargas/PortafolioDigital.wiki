@@ -1,6 +1,6 @@
 **Martes 10/09/2019**
 
-**UML, Patrones y Software de calidad**
+# **UML, Patrones y Software de calidad**
 
 Formas formales de hacer nuestro trabajo:
 Métodos de project management.
@@ -13,39 +13,39 @@ Todo lo mencionado anteriormente es lo que separa a un ingeniero de un niño.
 
 UML: Tiene una estrecha orientación con POO.
 
-**Paradigma orientado a objetos**
+## **Paradigma orientado a objetos**
 
 Un objeto empaqueta datos y procedimientos sobre la data. La data son los atributos y los métodos son procedimientos. La única forma de interactuar con un objeto es con un mensaje.
 
-**Interfaz de un objeto**
+### **Interfaz de un objeto**
 
 **Encapsular:** Es restringir el acceso a los detalles de la implementación. El estado interno del objeto está encapsulado. 
 Al nombre de un objeto, sus parámetros y return se le llama firma del método.
 
 El conjunto de firmas conforma la interfaz del objeto. Un objeto tiene una clase y ésta define la implementacipon del objeto: especifica los atributos y la interfaz del objeto. Los objetos se crean instanciando una clase. Cuando creo una instancia, reservo memoria para los atributos y métodos del objeto.
 
-**Herencia**
+### **Herencia**
 
 Forma de crear clases basada en clases existentes. Una subclase extiende a un padre.
 
-**Clase abstracta**
+### **Clase abstracta**
 
 Su propósito es definir una interfaz común para varias clases. No se puede instanciar, solo extender. La subclase de la la clase absracta se llama clase concreta. Una clase abstracta puede o no implementar métodos.
 
-**Overriding**
+### **Overriding**
 
 Consiste en remplazar el método original de su clase padre dentro de la clase hija.
 
-**Overloading**
+### **Overloading**
 
 Una clase puede un método con el mismo nombre que otro pero con diferentes parámetros o valor de return.
 
 
-Polimorfismo
+### Polimorfismo
 
 Heredar de una clase permite hacer override a un método de la clase padre. Dynamic binding: La asociación entre el objeto y el método se hace durante el run-time. Permite sustituir objetos que tienen interfaces idénticas en run-time.
 
-Composición de objetos
+**### Composición de objetos**
 
 Se puede reusar un objeto para:
 Herencia 
