@@ -45,7 +45,7 @@ Una clase puede un método con el mismo nombre que otro pero con diferentes par�
 
 Heredar de una clase permite hacer override a un método de la clase padre. Dynamic binding: La asociación entre el objeto y el método se hace durante el run-time. Permite sustituir objetos que tienen interfaces idénticas en run-time.
 
-**### Composición de objetos**
+### **Composición de objetos**
 
 Se puede reusar un objeto para:
 Herencia 
@@ -53,18 +53,18 @@ Composición
 
 En herencia se puede definir un objeto en términos de otro.
 
-Acoplamiento
+### Acoplamiento
 
 Grado de dependencia entre dos módulos o dos clases. Bajo acoplamiento: Si no hay mucha dependencia entre los módulos.
 
-Cohesión
+### Cohesión
 
 Grado en el cual los elementos o módulos de una clase están estrechamente relacionados. 
 
 El acoplamiento debería ser bajo y la cohesión debería ser alta.
 
 
-**UML**
+### **UML**
 
 Significa Unified Modeling Language. Es un lenguaje estandarizado para la elaboración de diagramas. El uso de UML da un standard profesional durante el SDLC (Software Development Life Cycle).
 
@@ -73,7 +73,7 @@ Como cualquier arquitecto entiende el dibujo de una casa un ingeniero entiende U
 
 **Jueves 12/09/19**
 
-¿Por qué es necesario hacer modeling?
+# ¿Por qué es necesario hacer modeling?
 
 Para comunicar la estructura deseada. 
 Visualizar y controlar la arquitectura del sistema.
