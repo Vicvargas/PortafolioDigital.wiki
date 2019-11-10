@@ -119,11 +119,10 @@ Depende del lenguaje: 1 byte, 2 bytes, 4 bytes... Los que equivalgan a un entero
 
 Investigar qué pasa con el stack durante la recursividad.
 
-¿Qué pasa con el stack durante la recursividad?
+**¿Qué pasa con el stack durante la recursividad?**
 
-Cada vez que ocurre una llamada recursiva se crea un nuevo stack frame.
-
-![](https://miro.medium.com/max/1854/1*hmEHkEhWWZHJQFN7CAeYpw.png)
+"Each time a function is called, the address of where to return to and certain information about the caller’s environment, such as some of the machine registers, are saved on the stack. The newly called function then allocates room on the stack for its automatic and temporary variables. This is how recursive functions in C can work. Each time a recursive function calls itself, a new stack frame is used, so one set of variables doesn’t interfere with the variables from another instance of the function."
+Tomado de: https://www.geeksforgeeks.org/memory-layout-of-c-program/
 
 
 
