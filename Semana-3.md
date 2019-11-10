@@ -1,7 +1,5 @@
 **Martes 06/08/19**
 
-**Contenidos**
-
 # **Memory Management: Program level**
 
 Cuando un programa está en ejecución se llama proceso. La forma en que está cargado en memoria varía según el lenguaje en el que estamos trabajando.
