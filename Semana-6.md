@@ -1,13 +1,13 @@
 **Martes 27/08/19**
 
-**Actividad**
+# **Actividad**
 
 Al inicio de la clase el profesor se encargó de leer y explicar las especificaciones del proyecto y de evacuar dudas o preguntas que tuviéramos acerca de éste.
 
 
-**Contenidos**
+# **Tema**
 
-**¿Qué es tiempo?**
+# **¿Qué es tiempo?**
 
 Tiempo de CPU; cuántas instrucciones ejecuto en x segundos.
 
