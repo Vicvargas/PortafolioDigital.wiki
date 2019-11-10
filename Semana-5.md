@@ -1,17 +1,16 @@
 
 **Martes 20/08/19**
 
-**Contenidos**
 
-**Punteros: Arrays y aritmética**
+# **Punteros: Arrays y aritmética**
 
 Declarar un array como int vec [5] es asignar un contiguo bloque de memoria. La variable vec es un puntero al primer elemento del array.
 
-**Referencias**
+## **Referencias**
 
 Significa casi lo mismo que un puntero, aunque es más usado en el contexto de pasar parámetros. Puntero se usa más en C++ y referencia en otros lenguajes. C++ soporta el tipo de dato referencia.
 
-**Pasar parámetros en C++**
+### **Pasar parámetros en C++**
 
 Existe paso de parámetros por valor y por referencia.
 
@@ -36,7 +35,7 @@ Fase de reclamación: Todas las celdas de memoria las retorna al memory pool.
 
 **Jueves 22/08/19**
 
-**Algoritmo**
+### **Algoritmo**
 
 Conjunto de instrucciones finitas y ordenadas para resolver un problema. Las instrucciones son computables y dan un resultado en un tiempo finito.
 
@@ -87,7 +86,7 @@ Un algoritmo es:
 ☼    Aplicaciones que se estén ejecutando en el computador
 
 
-¿Cómo deberia comparar el algoritmo para saber quién es mejor?
+### ¿Cómo deberia comparar el algoritmo para saber quién es mejor?
 
 * Tiempo (CPU): ¿Cuánto tiempo dura ejecutándose en una máquina específica?
 
@@ -107,7 +106,7 @@ Un algoritmo es:
 
 * Analítico: Modelo matemático (tiempo y espacio).
 
-**Complejidad Computacional**
+### **Complejidad Computacional**
 
 Clasifica el tiempo que toma un algoritmo.
 
