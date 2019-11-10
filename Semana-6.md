@@ -4,9 +4,6 @@
 
 Al inicio de la clase el profesor se encargó de leer y explicar las especificaciones del proyecto y de evacuar dudas o preguntas que tuviéramos acerca de éste.
 
-
-# **Tema**
-
 # **¿Qué es tiempo?**
 
 Tiempo de CPU; cuántas instrucciones ejecuto en x segundos.
