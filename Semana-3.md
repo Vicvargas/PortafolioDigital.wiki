@@ -8,7 +8,7 @@ Cuando un programa está en ejecución se llama proceso. La forma en que está c
 
 ![](https://1.bp.blogspot.com/--DbHJVG9YY8/XKBBfzMrwQI/AAAAAAAAAkY/b7AC1v1RZao5t5zqm7enpBuzbHcpTcuIACLcBGAs/s1600/memory%2B3.png)
 
-**Stack**
+### **Stack**
 
 Sección del memory layout. Se comporta de forma LIFO.
 Está compuesta por un set de stack frames y cada uno de estos es una llamada a una función. Cuando llamamos a una función, se crea un nuevo stack frame y se inserta al stack; cuando se hace un return, se quita un stack frame.
@@ -29,7 +29,7 @@ Cada stack frame contiene al menos uno de estos
 
 **El scope de las variables puede ayudar a entender cómo funciona el stack.**
 
-**Heap**
+### **Heap**
 
 Sección de un proceso de memory layout. No se gestiona automáticamente, hay que tener cuidado.
 
@@ -57,7 +57,7 @@ C provee un API:
 ![](https://support.novell.com/techcenter/articles/img/ana1997030103.gif)
 _Memory leak example_
 
-**¿Cuándo crear variables en el heap y cuándo en el stack?**
+### **¿Cuándo crear variables en el heap y cuándo en el stack?**
 
 Usar heap cuando:
 
@@ -75,7 +75,7 @@ No necesito que se ejecuten fuera de un método.
 
 La variable no crece dinámicamente.
 
-**Ventajas y desventajes del Heap y Stack**
+## **Ventajas y desventajes del Heap y Stack**
 
 **Heap**
 
