@@ -6,7 +6,7 @@ Realizamos una actividad llamada "La reja", la cual consiste en que a grupos de 
 
 
 
-# **Tema: Gestión de Memoria**
+# **Gestión de Memoria**
 
 ## ¿Qué es un sistema operativo? 
 
