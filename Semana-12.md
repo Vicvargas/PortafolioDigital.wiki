@@ -7,13 +7,13 @@ Al inicio de la clase hicimos parejas para elaborar una exposición acerca de lo
 
 ## **RAID 0**
 
-*     Striping a nivel de bloque.
-*     Divide el bloque del archivo entre los dos archivos.
-*     No tiene paridad.
-*     No tiene miroring.
-*     No tiene redundancia.
-*     Mínimo 2 discos duros.
-*     Más eficiente en espacio y en tiempo de acceso.
+* Striping a nivel de bloque.
+* Divide el bloque del archivo entre los dos archivos.
+* No tiene paridad.
+* No tiene miroring.
+* No tiene redundancia.
+* Mínimo 2 discos duros.
+* Más eficiente en espacio y en tiempo de acceso.
 
 
 ## **RAID 1**
