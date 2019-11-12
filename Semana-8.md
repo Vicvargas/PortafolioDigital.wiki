@@ -87,67 +87,74 @@ Para gestionar o mitigar riesgos.
 Modelamos porque es una técnica de ingeniería aceptada. Un modelo es la simplificación de la realidad o sea una abstracción.
 
 
-UML está compuesto por tres modelos:
-Funcional
-De objetos
-Dinámico
+_**UML está compuesto por tres modelos:**_
 
-Cada modelo compuesto por un set de diagramas.
+* Funcional
 
-Diagrama de casos de uso
+* De objetos
+
+* Dinámico
+
+**Cada modelo compuesto por un set de diagramas:**
+
+**Diagrama de casos de uso**
 
 Captura el comportamiento del sistema subsistema clase o componente como le aparece al usuario.
-
 Permite identificar cuáles funcionalidades están asociadas a qué usuario. Podemos tener herencia extend e include.
 
 Relaciones en los diagramas de casos de uso.
 
-Association
-Extend
-Include
-Generalization
+**Association**
 
-Class diagram o Vista estática
+**Extend**
+
+**Include**
+
+**Generalization**
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Uml_classes_en.svg/300px-Uml_classes_en.svg.png)
+
+**Class diagram o Vista estática**
 
 Captura la estructura de objetos. Incluye todas las estructuras de datos y las operaciones. No presenta información sobbre el comportamiento dinámico del sistema. 
 
-Diagrama de componentes
+**Diagrama de componentes**
 
-Diagrama de módulos del sistema.
+**Diagrama de módulos del sistema.**
 
-Modularidad: Agrupamiento lógico de clases.
+**Modularidad:** Agrupamiento lógico de clases.
 
-Diagrama de despliegue: Contiene las librerías que necesito para ejecutar el programa.
+**Diagrama de despliegue:** Contiene las librerías que necesito para ejecutar el programa.
 
-Diagrama de secuencia: Se utiliza para formalizar el comportamiento dinámico del sistema.
+**Diagrama de secuencia:** Se utiliza para formalizar el comportamiento dinámico del sistema.
 
-**Patrones de diseño**
+## **Patrones de diseño**
 
-Un patrón es una rergularidad discernile en el mundo de diseño. Los expertos reutilizan soluciones que les hayan servido en el pasado. Base new designs on prior experience.
+Un patrón es una regularidad discernile en el mundo de diseño. Los expertos reutilizan soluciones que les hayan servido en el pasado. "Base new designs on prior experience".
 
-Patrones de diseño en POO
+## Patrones de diseño en POO
 
 Solución reutilizable y general para un problema común. Contiene la descripción de la comunicación entre los objetos y las clases que permiten dar solución a un problema.
 
 Elementos que tienen los patrones:
 
-Nombre
+* Nombre
 
-Problema
+* Problema
 
-Solución
+* Solución
 
-Consecuencias - Positivas o Negativas
+* Consecuencias - Positivas o Negativas
 
 
 Se clasifican en dos categorías: Propósito y alcance.
 
+Propósito: Refleja lo que hace un patrón.
 
-Purpose: Reflects what a pattern does.
 Scope: Si el patrón es para clases u objetos.
 
 
-### **Crecionales**
+### **Creacionales**
 
 Cómo se crea el objeto. Permiten abstraer el proceso de instanciación.
 
@@ -167,26 +174,32 @@ Encapsular el conocimiento acerca de cuáles clases concretas utiliza el sistema
 Separar la construcción de un objeto complejo.
 
 ¿Cuándo aplicar?
+
 Cuando puedo tener componentes del producto y ensamblarlos al final.
 
-Ṕermite escocnder la estrucctura interna de un producto. Oculta cómo el producto es ensamblado.
+Permite escocnder la estrucctura interna de un producto. Oculta cómo el producto es ensamblado.
 
 
-Estructurales
+### **Estructurales**
+
 Relacionados a composición entre objetos y clases para dcrear nuevas funcionalidades.
 
 ### **Facade**
+
 Los clientes se comunican con el subsistema enviando solicitudes al Facade.
 
 Aplica cuando:
 
 Quiero dar vista simple.
+
 El Facade desacopla el subsistema de los clientes.
+
 Quiero definir un único punto de entrada para un sistema.
 
 ### **Adapter**
 
 Permite que dos clases que son incompatibles puedan comunicarse.
+
 Aplica cuando:
 
 Tengo clases que de otra forma no podrían trabajar juntas.
