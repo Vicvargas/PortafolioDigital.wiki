@@ -10,6 +10,8 @@ Secundario: Disco duro, SSD, USB.
 
  Unidad de almacenamiento no volátil. Almacenan información en platos rígidos que rotan rápidamente y que tienen superficies magnéticas. Unidad sellada que contiene cierta cantidad de platos como una pila. Tenemos cabezas de lectura y escritura electromagnéticas posicionadas por encima y por debajo de cada plato. Dispositivos de almacenamiento de acceso directo.
 
+![](https://www.pcactual.com/medio/2016/10/02/disco-duro_670fe35c.jpg)
+
 ### **Platos**
 
 Los platos son discos metalicos y circulares montados dentro de un disco duro. Son hechos de aluminio o un sustrato de vidrio y están cubiertos de una capa de óxido ferroso o una aleación de cobalto.
@@ -43,7 +45,7 @@ Cada plato está dividido en miles de círculos concéntricos. Estas pistas se a
 Convierte los bits en pulsos magnéticos cuando se va a almacenar en el plato. Realiza el proceso inverso para leer información del disco.
 
 
-
+![](http://www.carm.es/edu/pub/04_2015/images/image007.jpg)
 
 
 
