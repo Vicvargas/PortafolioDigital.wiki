@@ -1,4 +1,4 @@
-**Martes 01/10/2019**
+**Martes 01/10**
 
 
 Los dispositivos de almacenamiento del ordenador se clasifican en primarios y secundarios.
@@ -53,7 +53,7 @@ Convierte los bits en pulsos magnéticos cuando se va a almacenar en el plato. R
 
 
 
-**Jueves 03/10/2019**
+**Jueves 03/10**
 
 # **IDE**
 
