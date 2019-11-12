@@ -28,11 +28,13 @@ Cada plato está dividido en miles de círculos concéntricos. Estas pistas se a
 
 ### **Sectores**
 
-Cada pista se divide en pequeñas unidades llamadas sectores. Es la unidad básica de almacenamiento de datos en un HDD.
+* Cada pista se divide en pequeñas unidades llamadas sectores. Es la unidad básica de almacenamiento de datos en un HDD.
+* Una sola pista puede tener miles de sectores y cada sector puede contener más de 512 bytes.
 
-    Una sola pista puede tener miles de sectores y cada sector puede contener más de 512 bytes.
-    Se necesitan unos pocos bytes adicionales para mantener las estructuras de control y la detección y corrección de errores. Los sectores se agrupan en grupos.
-    Las brechas intersectoriales permiten detectar el inicio y el final de un sector.
+* Se necesitan unos pocos bytes adicionales para mantener las estructuras de control y la detección y corrección de errores. 
+* Los sectores se agrupan en grupos.
+
+* Las brechas intersectoriales permiten detectar el inicio y el final de un sector.
 
 ### **Cabezas de lectura / escritura**
 
