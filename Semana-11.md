@@ -10,13 +10,13 @@
 # **IDE**
 
 Incluía una interfaz ATA: Advanced Technology Attachment
-SATA: Serial Advanced Technology Attachment 
-PATA: Parallel Advanced Technology Attachment
-SCSI: Small Computer System Interface
+**SATA:** Serial Advanced Technology Attachment 
+**PATA:** Parallel Advanced Technology Attachment
+**SCSI:** Small Computer System Interface
 
 Conjunto de estándares para conectar computadores a un dispositivo.
 
-SAS: Serial Attached SCSI. Versión serial de SCSI. 
+**SAS:** Serial Attached SCSI. Versión serial de SCSI. 
 
 ## **Técnicas sobre arreglos de discos:** 
 
