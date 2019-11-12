@@ -69,3 +69,7 @@ Nos hicimos en grupos de 3 y se nos asignaron conceptos asociados a un tema y de
 
 
 **Jueves 07/11/19**
+
+Este fue el último día de clases.
+
+Realizamos el quiz 10. También comimos pizza e hicimos un mini libro donde escribimos retroalimentación acerca del curso y del profesor.
