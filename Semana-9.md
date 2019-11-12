@@ -109,6 +109,8 @@ Functionality Reliability Usability Efficiency Maintainability Portability
 
 ## **Algoritmos genéticos**
 
+![](https://media2.giphy.com/media/uMgsxrlpvbGSc/giphy.gif)
+
 En los años 50 y 60, los informáticos estudiaron los sistemas evolutivos con la idea de usarlos como una herramienta para optimizar problemas de ingeniería. Fue desarrollado por John Henry Holland (1970's) y está inspirado en el proceso de evolución biológica.
 
 Basado en conceptos como:
