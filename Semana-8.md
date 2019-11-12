@@ -121,6 +121,7 @@ public class HashTable {
 `}`
 
 `public int truncacion(int llave) {`
+
 	`//Ignorar parte de la llave y usar el resto como el indice del array`
 	`return llave%10;`
 `}`
