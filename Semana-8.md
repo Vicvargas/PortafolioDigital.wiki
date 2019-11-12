@@ -127,9 +127,12 @@ public class HashTable {
 `}`
 
 `public int folding(int llave) {`
+
 	`//Dividir la llave en partes`
 	`int primeraParte = llave/10;`
+
 	`int segundaParte = llave/100;`
+
 	`return primeraParte + segundaParte;`
 `}`
 
