@@ -1,8 +1,8 @@
-**Martes 22/10/2019**
+**Martes 22/10**
 
 No hubo lecciones.
 
-**Jueves 24/10/19**
+**Jueves 24/10**
 
 
 # **Actividad**
