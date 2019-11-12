@@ -1,6 +1,6 @@
-**Martes 15/10/19**
+**Martes 15/10**
 
-**RAID 10**
+## **RAID 10**
 
 * Referido como RAID 1+0.
 * Mirroring and stripping. 
@@ -14,14 +14,14 @@
 
 Finalizamos el tema de RAID.
 
-**File Systems**
+# **File Systems**
 
 Vamos a hablar de almacenamiento desde una perspectiva diferente. Veníamos hablando de discos y sus operaciones (leer y escribir en los bloques). Pero, si solo usáramos estas operaciones, ¿cómo sabríamos donde está toda la información? ¿Còmo evitar que un usuario accese a la información de otro usuario? ¿Cómo sabríamos cuáles bloques están disponibles?
 
 
 Un file system es una representación o una abstracción de la información almacenada en el disco duro; es una parte del sistema operativo que permite interactuar con los archivos. Nos la da el sistema operativo. Son unidades lógicas de información creadas por procesos y son independientes. La información contenida en los archivos es persistente: No se ve afectada por creación de procesos o terminación de procesos (la información se mantiene). 
 
-Tipos de file systems:
+**Tipos de file systems:**
 
 * Ext2, Ext3 (Linux)
 * NTFS (Windows)
@@ -32,27 +32,37 @@ Tipos de file systems:
 **Requerimientos para implementar un sistema de archivos:**
 
 Persistencia
+
 Velocidad
+
 Tamaño: Mayor capacidad de almacenamiento o gestionarlo de forma eficiente.
+
 Sharing: Brindar opción de compartir información de mis archivos con otros usuarios.
+
 Protección: Dejar que otras personas vean o editen mis archivos.
+
 Fácil de usar: Garantizar que brinde un acceso sencillo.
+
 Acceso random: Poder acceder a cualquier parte del sistema de archivos sin recorrer todo lo que tiene el disco duro.
 
 **Conceptos:**
 
 * Disco: Permanent storage.
+
 * Bloque: Smallest writable unit by a disk or FS.
+
 * Partición: Subset of blocks.
+
 * Volumen:Nombre que se le da a la colección de bloques.
+
 * Superbloque: Donde el file system almacena la información crítica.
 
 La abstracción de lo que está almacenado en un disco duro puede verse como una matriz. 
 
 
-**Archivos**
+## **Archivos**
 
-Abstracción que provee una forma de almacenar inbformación. Permite ocultar al usuario el detalle de cómo y dónde está guardada la información y cómo funcionan los discos.
+Abstracción que provee una forma de almacenar información. Permite ocultar al usuario el detalle de cómo y dónde está guardada la información y cómo funcionan los discos.
 
 **Estructura de los archivos**
 
@@ -64,7 +74,7 @@ Abstracción que provee una forma de almacenar inbformación. Permite ocultar al
 
 * Tree of records: Consiste en un árbol en el que los bloques o los récords no son necesariamente del mismo tamaño. Cada record tiene un key para permititr una búsqueda indexada rápida. Permite mejorar el rendimiento en cuanto a las búsquedas.
 
-**Tipos de archivos:**
+### **Tipos de archivos:**
 
 * Archivos regulares: Contienen información del usuario (Word, Excel...).
 
@@ -82,24 +92,25 @@ Abstracción que provee una forma de almacenar inbformación. Permite ocultar al
 Un archivo almacena metadata.
 
 Directorio: Special files used to keep track of files. The simplest form of directory system is having one directory ontaining all files. 
+
 Having al files in a single directory was not useful for general applications.
 A hierarchical directory system allowed to have as many directories as needed grouped in a suitable way.
 
 **Layout**
 
-File systems arestored on disks. El sector 0 del disco se llama Master Boot Record (MBR) es usado ára bootear la computadora. Al final del MBR se encuentra la tabla de partición. Esta tabla dice cuáles tienen sistemas operativos o cuáles son especiales para almacenar datos.
+File systems are stored on disks. El sector 0 del disco se llama Master Boot Record (MBR) es usado ára bootear la computadora. Al final del MBR se encuentra la tabla de partición. Esta tabla dice cuáles tienen sistemas operativos o cuáles son especiales para almacenar datos.
 
 ![](https://gcallah.github.io/OperatingSystems/graphics/FileSystemLayout.PNG)
 
-I-nodes: Almacenan la metadata de cada archivo.
+**I-nodes:** Almacenan la metadata de cada archivo.
 
-¿Cómo saber cuáles bloques pertenecen a cada archivo?
+**¿Cómo saber cuáles bloques pertenecen a cada archivo?**
 
-Asignación contigua: Todos los bloques de un archivo están físicamente uno a la par del otro. Su principal problema es la fragmentación porque voy a tener que desfragmentar el disco cada cierto tiempo.
+**Asignación contigua:** Todos los bloques de un archivo están físicamente uno a la par del otro. Su principal problema es la fragmentación porque voy a tener que desfragmentar el disco cada cierto tiempo.
 
-Asignación mediante lista enlazada: Mantener cada archivo como si fuera una lista enlazada de bloques de disco. La información no esytá contigua en el disco. Yo tengo un bloque y digo cual es el siguiente bloque. Estamos ganando en cómo estructuramos la información porque no hay que desfragmentar, pero pierdo el acceso random. Tengo que recorrer la lista.
+**Asignación mediante lista enlazada:** Mantener cada archivo como si fuera una lista enlazada de bloques de disco. La información no esytá contigua en el disco. Yo tengo un bloque y digo cual es el siguiente bloque. Estamos ganando en cómo estructuramos la información porque no hay que desfragmentar, pero pierdo el acceso random. Tengo que recorrer la lista.
 
-i-Nodes: Asocian cada archivo con una estructura de dato la cual enlista los atributos y direcciones de disco del bloque de archivos. Aprovecho las ventajas de las anteriores porque permito referenciar a otros bloques y tengo acceso secuencial para poder almacenar archivos de mayor información. 
+**i-Nodes:** Asocian cada archivo con una estructura de dato la cual enlista los atributos y direcciones de disco del bloque de archivos. Aprovecho las ventajas de las anteriores porque permito referenciar a otros bloques y tengo acceso secuencial para poder almacenar archivos de mayor información. 
 
 ![](https://qph.fs.quoracdn.net/main-qimg-db2146bf7517f4316d54925076137f4b.webp)
 
@@ -110,12 +121,12 @@ i-Nodes: Asocian cada archivo con una estructura de dato la cual enlista los atr
 
 Su principal ventaja es que necesita estar en memoria solamente cuando el archivo está abierto. Voy cargando por bloques la información, un ejemplo es Word que va cargando la información a medida que hago scroll.
 
-Tarea moral: Revisar qué son los i-nodos y cómo funcionan.               
+**Tarea moral:** Revisar qué son los i-nodos y cómo funcionan.               
 
 
-**Jueves 17/10/19**
+**Jueves 17/10**
 
-**Algoritmos de compresión**
+# **Algoritmos de compresión**
 
 Lo que se busca es reducir la cantidad de bits que tenía la información original mediante de su codificación. El proceso de reducir el tamaño de la data se llama compresión. 
 
@@ -127,11 +138,11 @@ Lo que se busca es reducir la cantidad de bits que tenía la información origin
 
 La compresión es importante porque ayuda a reducir la cantidad de recursos como espacio de almacenamiento o capacidad de transmisión. 
 
-Algoritmos sin pérdida
+## Algoritmos sin pérdida
 
 Estos permiten que la data asea recuperada a aprtir de la data comprimida. 
 
-Huffmann Code
+### **Huffmann Code**
 
 David H. desarrolló este algoritmo como estudiante en el MIT en 1950. 
 Es probablemente el algoritmo que más ha prevalecido.
@@ -147,9 +158,7 @@ Symbols are arranged in a list according to its probability. This ordered list s
 Un nuevo nodo es creado a partir de la información de los nodos primeros de la lista. Sumo la cantidad de apariciones de los dos caracteres que estoy tomando y sumo la cantidad de caracteres que tienen los dos.
 El nuevo nodo es agregado a la lista enlazada, con el valor de probabilidad igual a la suma. 
 
-
-Huffman Code: Decompression
-
+![](http://robotics.cs.tamu.edu/dshell/cs314/sa6/images/huffman.png)
 
 
 
