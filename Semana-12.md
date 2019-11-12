@@ -1,5 +1,65 @@
 **Martes 08/10/19**
 
+## **Actividad**
+
+Al inicio de la clase hicimos parejas para elaborar una exposición acerca de los RAID.
+
+
+## **RAID 0**
+
+*     Striping a nivel de bloque.
+*     Divide el bloque del archivo entre los dos archivos.
+*     No tiene paridad.
+*     No tiene miroring.
+*     No tiene redundancia.
+*     Mínimo 2 discos duros.
+*     Más eficiente en espacio y en tiempo de acceso.
+
+
+## **RAID 1**
+
+*     No tiene striping.
+*     Tiene miroring.
+*     Tiene redundancia.
+*     Mínimo 2 discos duros.
+*     Resulta útil cuando queremos tener más seguridad desaprovechando capacidad.
+
+
+## **RAID 3**
+
+*     Striping a nivel de bytes.
+*     No es muy utilizado.
+*     Tiene redundancia.
+*     Permite transferencia de datos, videos e imágenes.
+*     Mínimo 3 discos duros.
+*     Uno de los discos duros para datos de paridad.
+
+
+## **RAID 4**
+
+*     Striping a nivel de bloque.
+*     Disco duro exclusivo para la paridad.
+*     Efectivo para almacenar archivos de gran tamaño y tener control de errores.
+*     Tiene redundancia.
+*     Acceso independiente.
+*     Mínimo 3 discos duros donde 2 son para control de errores y 1 para paridad.
+*     Se almacena en volúmenes dinámicos.
+*     Los volúmenes trabajan de forma independiente.
+*     Los procesos de escritura se hacen muy lentos por efecto cuello de botella.
+
+
+## **RAID 5**
+
+*     También llamado partición de paridad.
+*     Striping a nivel de bloque.
+*     Distribuye la información de paridad entre todos los discos.
+*     Mínimo 3 discos duros.
+*     Lectura rápida, escritura lenta porque la paridad tiene que seer calculada.
+*     Es el más usado.
+
+
+
+
 
 
 **Jueves 10/10/19**
