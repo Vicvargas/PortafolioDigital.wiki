@@ -1,29 +1,28 @@
-**Jueves 26/09/19**
+**Jueves 26/09**
 
-**Contenidos**
 
-**Dynamic programming**
+# **Dynamic programming**
 
 Method for solving optimization problems by breaking them down into simpler problems(like divide and conquer)
 
-After solve the simpler probles, DP combines the simpler solutions to form a solution to the problem.
+After solve the simpler problems, DP combines the simpler solutions to form a solution to the problem.
 
-Richard E. Bellman la inventò en 1957.
+Richard E. Bellman la inventó en 1957.
 
-Caracterìsticas de un problema para resolverse con dynamic programming:
+**Características de un problema para resolverse con dynamic programming:**
 
--Estuctura òptima: Solution of a given optimization problem can ve found by combination of optimal solutions to its subroblems.
+-Estuctura óptima: Solution of a given optimization problem can be found by combination of optimal solutions to its subroblems.
 
 -Overlapping subproblems: You have to solve the subproblem over and over.
 
 
 Caso de fibonacci:
 
-- Estructura òptima: Cada soluciòn a un subproblema is òptima, tenemos dos casos base que son òptimos (exactos, como fibonacci de 0 y de 1).
+- Estructura óptima: Cada solución a un subproblema es óptima, tenemos dos casos base que son +optimos (exactos, como fibonacci de 0 y de 1).
 
 - Overlapping: Si quiero calcular el fibonacci de 10 tengo que calcular el fibonacci de 7 tres veces.
 
-En programaciòn dinàmica hay problemas que se van a repetir, esta es la diferencia con el divide y venceràs.
+En programación dinámica hay problemas que se van a repetir, esta es la diferencia con el divide y vencerás.
 Tiene un approach bottom-up.
 
 Divide and Conquer: Resolver uno de los problemas no ayudará a resolver otro. Tengo un enfoque de resolución top-down.
