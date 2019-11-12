@@ -98,6 +98,7 @@ Realizamos la primera actividad de la bitácora.
 `import java.util.*; `
 
 `public class HashTable { `
+
     `private Hashtable<Integer, String> hm; `
     `public HashTable() { `
     `hm = new Hashtable<Integer, String>(); `
