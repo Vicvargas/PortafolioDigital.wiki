@@ -75,6 +75,8 @@ ISO/IEC 9126-I Software Quality
 
 Generally accepted software quality standard
 
+![](https://cdn.softwaretestinghelp.com/wp-content/qa/uploads/2018/11/what-is-SQA-2.jpg)
+
 Se divide en : 
 
 Modelo de calidad
@@ -98,5 +100,5 @@ External and internal: Categories
 
 Functionality Reliability Usability Efficiency Maintainability Portability
 
-![](https://www.donlevi.com/images/software_quality.png)
+
 
