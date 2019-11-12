@@ -7,7 +7,7 @@
 
 **Jueves 03/10/2019**
 
-IDE
+# **IDE**
 
 Incluía una interfaz ATA: Advanced Technology Attachment
 SATA: Serial Advanced Technology Attachment 
