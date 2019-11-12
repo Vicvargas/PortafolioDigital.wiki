@@ -64,6 +64,11 @@ Al inicio de la clase hicimos parejas para elaborar una exposición acerca de lo
 
 **Jueves 10/10/19**
 
+## **Actividad**
+
+
+Se realizó el quiz #7.
+Se compararon los distintos tipos de RAID.
 
 **Raid 1** 
 
