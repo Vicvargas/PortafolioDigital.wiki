@@ -6,7 +6,7 @@ Los dispositivos de almacenamiento del ordenador se clasifican en primarios y se
 Primario: RAM.
 Secundario: Disco duro, SSD, USB.
 
-**Disco duro** 
+## **Disco duro** 
 
  Unidad de almacenamiento no volátil. Almacenan información en platos rígidos que rotan rápidamente y que tienen superficies magnéticas. Unidad sellada que contiene cierta cantidad de platos como una pila. Tenemos cabezas de lectura y escritura electromagnéticas posicionadas por encima y por debajo de cada plato. Dispositivos de almacenamiento de acceso directo.
 
