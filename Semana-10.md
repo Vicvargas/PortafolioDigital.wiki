@@ -3,13 +3,13 @@
 
 # **Dynamic programming**
 
-M
+
 Método para resolver problemas de optimización dividiéndolos en problemas más simples (como divide y vencerás). Después de resolver los problemas simples, DP combina las soluciones simples para formar una solución al problema.
 
 
 Richard E. Bellman la inventó en 1957.
 
-## **Características de un problema para resolverse con dynamic programming:**
+### **Características de un problema para resolverse con dynamic programming:**
 
 **-Estuctura óptima:** La solución de un problema dado puede ser encontrada al combinar óptimas soluciones a sus subproblemas.
 
