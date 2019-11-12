@@ -6,4 +6,4 @@ No hubo lecciones.
 
 # **Actividad**
 
-Empezamos el taller de bases de datos.
+Realizamos el quiz 9. Empezamos el taller de bases de datos en MySQL Management Studio.
