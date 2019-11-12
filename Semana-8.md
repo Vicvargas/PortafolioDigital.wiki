@@ -93,7 +93,7 @@ Realizamos la primera actividad de la bitácora.
 
 **3.**
 
-package hash;
+`package hash;
 
 import java.util.*;
 
@@ -132,10 +132,8 @@ public class HashTable {
 	`return primeraParte + segundaParte;`
 `}`
 
-//Colisiones se pueden evitar examinando la tabla de hash y tratando`
-//de encontrar otra ranura abierta para contener el elemento que causa la colisión
-
-
+`//Colisiones se pueden evitar examinando la tabla de hash y tratando`
+`//de encontrar otra ranura abierta para contener el elemento que causa la colisión`
 
 
 **Jueves 12/09/19**
