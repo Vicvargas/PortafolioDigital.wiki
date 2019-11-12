@@ -3,24 +3,28 @@
 
 Los dispositivos de almacenamiento del ordenador se clasifican en primarios y secundarios.
 
-    Primario: Nos referimos a la RAM.
-    Secundario: Disco duro, SSD, USB.
+Primario: RAM.
+Secundario: Disco duro, SSD, USB.
 
-Disco duro: unidad de almacenamiento no volátil. Almacenan información en platos rígidos que rotan rápidamente y que tienen superficies magnéticas. Unidad sellada que contiene cierta cantidad de platos como una pila. Tenemos cabezas de lectura y escritura electromagnéticas posicionadas por encima y por debajo de cada plato. Dispositivos de almacenamiento de acceso directo.
+**Disco duro** 
 
-Platos:
+ Unidad de almacenamiento no volátil. Almacenan información en platos rígidos que rotan rápidamente y que tienen superficies magnéticas. Unidad sellada que contiene cierta cantidad de platos como una pila. Tenemos cabezas de lectura y escritura electromagnéticas posicionadas por encima y por debajo de cada plato. Dispositivos de almacenamiento de acceso directo.
 
-    Los platos son discos metalicos y circulares montados dentro de un disco duro.
-    Los platos son hechos de aluminio o un sustrato de vidrio.
-    Cubierto de una capa de oxido ferroso o una aleación de cobalto.
+### **Platos**
 
-Pistas: Cada plato está dividido en miles de círculos concéntricos.
+Los platos son discos metalicos y circulares montados dentro de un disco duro. Son hechos de aluminio o un sustrato de vidrio y están cubiertos de una capa de óxido ferroso o una aleación de cobalto.
 
-    Estas pistas se asemejan a la estructura de los anillos anuales de un árbol.
-    Toda la información se almacena en pistas.
-    La pista externa es la pista 0.
-    Cada pista puede almacenar una gran cantidad de datos contando hasta miles de bytes.
-    Hay pistas en ambos lados del plato.
+### **Pistas** 
+
+Cada plato está dividido en miles de círculos concéntricos. Estas pistas se asemejan a la estructura de los anillos anuales de un árbol.
+
+    * Toda la información se almacena en pistas.
+
+    *La pista externa es la pista 0.
+
+    *Cada pista puede almacenar una gran cantidad de datos contando hasta miles de bytes.
+
+    *Hay pistas en ambos lados del plato.
 
 Sectores: cada pista se divide en pequeñas unidades llamadas sectores. Es la unidad básica de almacenamiento de datos en un HDD.
 
