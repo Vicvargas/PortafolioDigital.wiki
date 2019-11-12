@@ -43,9 +43,9 @@ Al inicio de la clase hicimos parejas para elaborar una exposición acerca de lo
 * Tiene redundancia.
 * Acceso independiente.
 * Mínimo 3 discos duros donde 2 son para control de errores y 1 para paridad.
-*     Se almacena en volúmenes dinámicos.
-*     Los volúmenes trabajan de forma independiente.
-*     Los procesos de escritura se hacen muy lentos por efecto cuello de botella.
+* Se almacena en volúmenes dinámicos.
+* Los volúmenes trabajan de forma independiente.
+* Los procesos de escritura se hacen muy lentos por efecto cuello de botella.
 
 
 ## **RAID 5**
