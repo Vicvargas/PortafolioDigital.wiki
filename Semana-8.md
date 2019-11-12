@@ -114,31 +114,21 @@ public class HashTable {
 `public int midSquare(int llave) {`
 
 	`//Tomar la llave y elevarla al cuadrado`
-
 	`int llaveCuadrado = llave^2;`
-
 	`//Tomar los r digitos de en medio del resultado`
-
 	`int r = llaveCuadrado = llaveCuadrado/10;`
-
 	`return (2^r)-1;`
 `}`
 
 `public int truncacion(int llave) {`
-
 	`//Ignorar parte de la llave y usar el resto como el indice del array`
-
 	`return llave%10;`
 `}`
 
 `public int folding(int llave) {`
-
 	`//Dividir la llave en partes`
-
 	`int primeraParte = llave/10;`
-
 	`int segundaParte = llave/100;`
-	
 	`return primeraParte + segundaParte;`
 `}`
 
