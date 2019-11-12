@@ -174,7 +174,10 @@ Problemas: HashTable pequeña y muchos keys.
 
 **Jueves 29/08/19**
 
-**Pathfinding**
+# **Pathfinding**
+
+![](https://www.magicaltimebean.com/wp-content/uploads/2014/11/hitboxes1.gif)
+
 
 * Encuentra la ruta más corta.
 
