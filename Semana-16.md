@@ -1,5 +1,8 @@
 **05/11/19**
 
+## **Actividad**
+
+Continuamos con el taller de bases de datos.
 
 **Script para insertar datos en MySQL:**
 
