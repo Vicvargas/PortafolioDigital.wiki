@@ -98,11 +98,8 @@ package hash;
 import java.util.*;
 
 public class HashTable {
-
     `private Hashtable<Integer, String> hm;`
-
 `public HashTable() {`
-
 	`hm = new Hashtable<Integer, String>(); `
 `}`
 
@@ -111,7 +108,6 @@ public class HashTable {
 	`//Elegimos un número primo para definir los buckets`
 
 	`int primo = 2;`
-
 	`return llave%primo;`
 `}`
 
