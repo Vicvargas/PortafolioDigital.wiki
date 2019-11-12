@@ -229,6 +229,8 @@ Esto da un vector de bits de 32 posiciones (4 bytes)
 
 Para cada nueva solución, se selecciona un par de padres (proporcional a su estado físico).
 
+![](http://mnemstudio.org/ai/ga/images/crossover2.gif)
+
 **Mutación e inversión**
 
 * Mutación (baja probabilidad) e inversión (muy baja probabilidad).
