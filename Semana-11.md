@@ -40,7 +40,7 @@ Cada plato está dividido en miles de círculos concéntricos. Estas pistas se a
 
  Interfaz entre el campo magnético donde se almacenan los datos y los componentes electrónicos en el disco duro.
 
-    Convierte los bits en pulsos magnéticos cuando se va a almacenar en el plato. Realiza el proceso inverso para leer información del disco.
+Convierte los bits en pulsos magnéticos cuando se va a almacenar en el plato. Realiza el proceso inverso para leer información del disco.
 
 
 
