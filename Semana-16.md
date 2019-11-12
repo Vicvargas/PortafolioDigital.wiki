@@ -68,4 +68,4 @@ Nos hicimos en grupos de 3 y se nos asignaron conceptos asociados a un tema y de
 ![](https://i.imgur.com/hLr4pNf.png)
 
 
-
+**Jueves 07/11/19**
