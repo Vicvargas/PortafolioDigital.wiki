@@ -3,20 +3,19 @@
 
 # **Dynamic programming**
 
-Method for solving optimization problems by breaking them down into simpler problems(like divide and conquer)
+M
+Método para resolver problemas de optimización dividiéndolos en problemas más simples (como divide y vencerás). Después de resolver los problemas simples, DP combina las soluciones simples para formar una solución al problema.
 
-After solve the simpler problems, DP combines the simpler solutions to form a solution to the problem.
 
 Richard E. Bellman la inventó en 1957.
 
-**Características de un problema para resolverse con dynamic programming:**
+## **Características de un problema para resolverse con dynamic programming:**
 
--Estuctura óptima: Solution of a given optimization problem can be found by combination of optimal solutions to its subroblems.
+**-Estuctura óptima:** La solución de un problema dado puede ser encontrada al combinar óptimas soluciones a sus subproblemas.
 
--Overlapping subproblems: You have to solve the subproblem over and over.
+**-Overlapping subproblems:** Hay que solucionar el subproblema una y otra vez. 
 
-
-Caso de fibonacci:
+**Caso de fibonacci:**
 
 - Estructura óptima: Cada solución a un subproblema es óptima, tenemos dos casos base que son +optimos (exactos, como fibonacci de 0 y de 1).
 
@@ -25,12 +24,12 @@ Caso de fibonacci:
 En programación dinámica hay problemas que se van a repetir, esta es la diferencia con el divide y vencerás.
 Tiene un approach bottom-up.
 
-Divide and Conquer: Resolver uno de los problemas no ayudará a resolver otro. Tengo un enfoque de resolución top-down.
+### **Divide and Conquer:** Resolver uno de los problemas no ayudará a resolver otro. Tengo un enfoque de resolución top-down.
 
 ![](https://smartgridguerard.files.wordpress.com/2016/01/progdyn.png?w=1125)
 
 
-**Memorización**
+### **Memorización**
 
 Después de resolver un subproblema, lo guardo en una tabla para utilizarlo después.
 
@@ -43,7 +42,7 @@ creo una matriz con los elementos de los strings para ver donde se están repiti
 **Tarea moral**: Investigar cómo se soluciona el problema de la mochila (Knapsack problem) con algoritmos genéticos y con dynamic programming.
 
 
-**Algoritmos voraces (Greedy algorithms)**
+# **Algoritmos voraces (Greedy algorithms)**
 
 Un algoritmo voraz toma siempre la mejor decisión basado en la información que tiene en cada iteración. Hace una decisión local esperando que ésta ayude a tomar la mejor decisión global.
 
@@ -51,7 +50,7 @@ En algunas ocasiones podrían no proveer la solución óptima, pero sí la aprox
 
 Ejemplo: Dijkstra Algorithm
 
-Partes de un algoritmo voraz:
+## **Partes de un algoritmo voraz:**
 
 - Conjunto de candidatos
 
@@ -69,7 +68,7 @@ Partes de un algoritmo voraz:
 if x = 0, stops.
 
 
-Algoritmos Probabilísticos
+# Algoritmos Probabilísticos
 
 
 Cuando un algoritmo toma una decisión, es preferible que la decisión tenga un factor random. Si queremos una decisión que no importa si es cercana a la óptima. Aun con el mismo input es muy probable que obtenga resultados diferentes.
@@ -81,7 +80,7 @@ Comparado con los algoritmos determinísticos, estos podrían fallar o incluso n
 
 R/ Por un fallo en el hardware.
 
-Categorías:
+**Categorías:**
 
 - Numéricos: 90% de probabilidad de dar una solución correcta, entre más tiempo se ejecute mejor será la aproximación.
 
