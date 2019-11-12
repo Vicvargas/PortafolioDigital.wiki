@@ -60,3 +60,12 @@ INNER JOIN Notes N ON E.carnet = N.carnet
 
 WHERE E.carnet IN (2017097147, 2017080238)
 
+
+## **Segunda actividad de la bitácora**
+
+Nos hicimos en grupos de 3 y se nos asignaron conceptos asociados a un tema y debíamos hacer un agrupamiento lógico de estos conceptos, después de que el profesor revisara que estaban bien hicimos un mapa conceptual con estos conceptos y sus relaciones. 
+
+
+
+
+
