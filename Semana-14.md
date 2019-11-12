@@ -4,6 +4,11 @@ No hubo lecciones.
 
 **Jueves 24/10/19**
 
+
+# **Actividad**
+
+Realizamos los quices 8 y 9. También realizamos las exposiciones de los algoritmos de compresión.
+
 **LZZ8**
 
 Fue la base para el algoritmo LZW.
