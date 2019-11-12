@@ -73,6 +73,10 @@ Como cualquier arquitecto entiende el dibujo de una casa un ingeniero entiende U
 
 **Jueves 12/09/19**
 
+Realizamos el quiz 4.
+
+
+
 # ¿Por qué es necesario hacer modeling?
 
 Para comunicar la estructura deseada. 
@@ -172,8 +176,7 @@ Estructurales
 Relacionados a composición entre objetos y clases para dcrear nuevas funcionalidades.
 
 ### **Facade**
-
-LOs clientes se comunican con el subsistema enviando solicitudes al FAcade.
+Los clientes se comunican con el subsistema enviando solicitudes al Facade.
 
 Aplica cuando:
 
@@ -188,4 +191,3 @@ Aplica cuando:
 
 Tengo clases que de otra forma no podrían trabajar juntas.
 
-### **Patrones de comportamiento**
