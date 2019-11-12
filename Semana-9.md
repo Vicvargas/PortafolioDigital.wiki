@@ -100,5 +100,6 @@ External and internal: Categories
 
 Functionality Reliability Usability Efficiency Maintainability Portability
 
+![](https://hackernoon.com/hn-images/0*okq3czjTQIdd9GpB.)
 
 
