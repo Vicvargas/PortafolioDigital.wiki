@@ -1,4 +1,4 @@
-**Martes 08/10/19**
+**Martes 08/10**
 
 ## **Actividad**
 
@@ -62,7 +62,7 @@ Al inicio de la clase hicimos parejas para elaborar una exposición acerca de lo
 
 
 
-**Jueves 10/10/19**
+**Jueves 10/10**
 
 ## **Actividad**
 
