@@ -148,7 +148,7 @@ public class HashTable {
 
 `//Colisiones se pueden evitar examinando la tabla de hash y tratando`
 
-`//de encontrar otra ranura abierta para contener el elemento que causa la colisión
+`//de encontrar otra ranura abierta para contener el elemento que causa la colisión`
 
 **Jueves 12/09/19**
 
