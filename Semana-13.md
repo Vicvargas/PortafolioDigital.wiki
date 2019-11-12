@@ -31,19 +31,19 @@ Un file system es una representación o una abstracción de la información alma
 
 **Requerimientos para implementar un sistema de archivos:**
 
-Persistencia
+* Persistencia
 
-Velocidad
+* Velocidad
 
-Tamaño: Mayor capacidad de almacenamiento o gestionarlo de forma eficiente.
+* Tamaño: Mayor capacidad de almacenamiento o gestionarlo de forma eficiente.
 
-Sharing: Brindar opción de compartir información de mis archivos con otros usuarios.
+* Sharing: Brindar opción de compartir información de mis archivos con otros usuarios.
 
-Protección: Dejar que otras personas vean o editen mis archivos.
+* Protección: Dejar que otras personas vean o editen mis archivos.
 
-Fácil de usar: Garantizar que brinde un acceso sencillo.
+* Fácil de usar: Garantizar que brinde un acceso sencillo.
 
-Acceso random: Poder acceder a cualquier parte del sistema de archivos sin recorrer todo lo que tiene el disco duro.
+* Acceso random: Poder acceder a cualquier parte del sistema de archivos sin recorrer todo lo que tiene el disco duro.
 
 **Conceptos:**
 
