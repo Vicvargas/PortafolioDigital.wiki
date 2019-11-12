@@ -18,13 +18,13 @@ Los platos son discos metalicos y circulares montados dentro de un disco duro. S
 
 Cada plato está dividido en miles de círculos concéntricos. Estas pistas se asemejan a la estructura de los anillos anuales de un árbol.
 
-    * Toda la información se almacena en pistas.
+* Toda la información se almacena en pistas.
 
-    * La pista externa es la pista 0.
+* La pista externa es la pista 0.
 
-    * Cada pista puede almacenar una gran cantidad de datos contando hasta miles de bytes.
+* Cada pista puede almacenar una gran cantidad de datos contando hasta miles de bytes.
 
-    * Hay pistas en ambos lados del plato.
+* Hay pistas en ambos lados del plato.
 
 ### **Sectores**
 
