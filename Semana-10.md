@@ -90,18 +90,18 @@ Categorías:
 -Monte Carlo algorithms: Calcula la solución correcta con un alto porcentajde de probabilidad, longer runtime increases the probability of a right answer.
 
 
-**Some thoughts on web development:**
+### **Some thoughts on web development:**
 
-web page: documento que puede ser accesado por un buscador web y que está en la world wide web. Escrita en HTML, XML O JS.
+**Web page:** documento que puede ser accesado por un buscador web y que está en la world wide web. Escrita en HTML, XML O JS.
 
-Página estática: El contenido es estático a menos que edite la página como tal.
+**Página estática:** El contenido es estático a menos que edite la página como tal.
 
-Página dinámica: Pueden cambiar el contenido dependiendo de la lógica. Son generadas por el servidor.
+**Página dinámica:** Pueden cambiar el contenido dependiendo de la lógica. Son generadas por el servidor.
 
-Web application: Es software que puede correrse en un web browser.
+**Web application:** Es software que puede correrse en un web browser.
 Compuesto por:  UI Layer, Logic Layer, Data Layer.
 
-Se necesitan estos componentes: Browser, DB Server, Applicstion server and optionally web server.
+**Se necesitan estos componentes:** Browser, DB Server, Application server and optionally web server.
 
 El web 2.o brindó la posibilidad de agregar lógica del lado del cliente. Usando, por ejemplo, JavaScript, la UI es más interactiva. 
 
