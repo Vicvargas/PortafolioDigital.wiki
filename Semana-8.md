@@ -93,11 +93,11 @@ Realizamos la primera actividad de la bitácora.
 
 **3.**
 
-package hash;
+`package hash; `
 
-import java.util.*;
+`import java.util.*; `
 
-public class HashTable {
+`public class HashTable { `
     `private Hashtable<Integer, String> hm;`
 `public HashTable() {`
 	`hm = new Hashtable<Integer, String>(); `
