@@ -1,3 +1,7 @@
+**Martes 22/10/2019**
+
+No hubo lecciones.
+
 **Jueves 24/10/19**
 
 **LZZ8**
