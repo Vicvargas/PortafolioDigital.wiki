@@ -105,152 +105,135 @@ Functionality Reliability Usability Efficiency Maintainability Portability
 
 **Jueves 19/09**
 
-Técnicas de diseño de algorítmos
-Algorítmos genéticos
+# **Técnicas de diseño de algoritmos**
 
-    En los años 50 y 60, los informáticos estudiaron los sistemas evolutivos con la idea de usarlos como una herramienta para optimizar problemas de ingeniería.
+## **Algoritmos genéticos**
 
-    Desarrollado por John Henry Holland (1970's)
-
-    Inspirado en el proceso de evolución biológica.
+En los años 50 y 60, los informáticos estudiaron los sistemas evolutivos con la idea de usarlos como una herramienta para optimizar problemas de ingeniería. Fue desarrollado por John Henry Holland (1970's) y está inspirado en el proceso de evolución biológica.
 
 Basado en conceptos como:
 
-    Seleccion natural
+* Seleccion natural
 
-    Herencia genética
+* Herencia genética
 
-    Mutaciones
+* Mutaciones
 
-    Basado en el trabajo de Charles Darwin (1859)
+* Basado en el trabajo de Charles Darwin (1859)
 
-    Los algoritmos genéticos (AG) son algoritmos de búsqueda heurística adaptativa basados en las ideas evolutivas de la selección natural y la genética.
+ Los algoritmos genéticos (AG) son algoritmos de búsqueda heurística adaptativa basados en las ideas evolutivas de la selección natural y la genética.
 
-    Representan una explotación inteligente de una búsqueda aleatoria utilizada para resolver problemas de optimización
+Representan una explotación inteligente de una búsqueda aleatoria utilizada para resolver problemas de optimización
 
-    No es totalmente aleatorio, explotan información histórica para dirigir la búsqueda
+No es totalmente aleatorio, explotan información histórica para dirigir la búsqueda. Esto simula el proceso de selección natural. Utiliza técnicas inspiradas en la biología evolutiva, como la herencia, la mutación, la selección y la recombinación.
 
-    Esto simula el proceso de selección natural
+**¿Qué debe ser definido?**
 
-    Utilice técnicas inspiradas en la biología evolutiva, como la herencia, la mutación, la selección y la recombinación.
+* Representación genética del dominio de la solución.
+* Función de aptitud para evaluar el dominio de la solución.
 
-¿Qué debe ser definido?
+**Algunas definiciones:**
 
-    Representación genética del dominio de la solución.
-    Función de aptitud para evaluar el dominio de la solución.
+* Célula: contiene cromosomas (cadena de ADN)
+* Cromosoma: conjunto de genes (bloque de ADN)
+* Genotipo: colección de genes de un responsable de un rasgo particularReproducción: combinación de genes de padres
+* Mutación: errores durante la reproducción
+* Fitness: cuánto puede reproducirse antes de morir
+* Supervivencia del más apto
 
-Evolución, algunas definiciones:
+**¿Cómo funciona?**
 
-    Célula: contiene cromosomas (cadena de ADN)
-    Cromosoma: conjunto de genes (bloque de ADN)
-    Genotipo: colección de genes de un responsable de un rasgo particular
-    Reproducción: combinación de genes de padres
-    Mutación: errores durante la reproducción
-    Fitness: cuánto puede reproducirse antes de morir
-    Supervivencia del más apto
+La evolución comienza con una población aleatoria, esto se llama primera generación. En cada generación, se calcula la aptitud de cada individuo, después se seleccionan varios individuos de la población actual en función de su estado físico. Estos individuos se combinan para obtener nuevos individuos. Algunos individuos son descartados de la nueva población (condición física más baja). Tenemos una nueva población, la próxima generación, esta generación se usa en la próxima iteración del algoritmo
 
-¿Cómo funciona?
+**¿Cuándo ha terminado?**
 
-    La evolución comienza con una población aleatoria, esto se llama primera generación
-    En cada generación, se calcula la aptitud de cada individuo
-    Se seleccionan varios individuos de la población actual en función de su estado físico
-    Estos individuos se combinan para obtener nuevos individuos.
-    Algunas personas son descartadas de la nueva población (condición física más baja)
-    Tenemos una nueva población, la próxima generación, esta generación se usa en la próxima iteración del algoritmo
+* Alcanzar un número máximo de generaciones
+* No hay cambios en el material genético de la población.
+* Una solución adecuada puede o no haber alcanzado
 
-¿Cuándo ha terminado?
+**Más definiciones**
 
-    Alcanzar un número máximo de generaciones
-    No hay cambios en el material genético de la población.
-    Una solución adecuada puede o no haber alcanzado
+* Individuo: cualquier solución posible
 
-Más definiciones
+* Población: grupo de todos los individuos.
 
-    Individual: cualquier solución posible
+* Espacio de búsqueda: todas las soluciones posibles para un problema
 
-    Población: grupo de todos los individuos.
+* Cromosoma: esquema / plan para un individuo
 
-    Espacio de búsqueda: todas las soluciones posibles para un problema
+* Rasgo: Aspecto de un individuo
 
-    Cromosoma: esquema / plan para un individuo
+* Genoma: colección de cromosomas para un individuo
 
-    Rasgo: Aspecto de un individuo
 
-    Genoma: colección de cromosomas para un individuo Representation of the solution:
+**Representación de la solución:**
 
-    La representación típica de una solución es una matriz de bits
+ La representación típica de una solución es una matriz de bits. Intente utilizar una representación de longitud fija, esto facilitará el cruce.
 
-    Intente utilizar una representación de longitud fija, esto facilitará el cruce
+    
+**Vectores de bits**
 
-    Por ejemplo, en el problema, podemos representar la solución de nuestro problema como una matriz de 16 bits
+* Tipo especializado para trabajar con matrices de bits (valores booleanos).
+* Sin desperdicio de espacio.
+* No hay un tipo "bit" en algunos lenguajes de programación, trabajamos con tipos más grandes para representar una matriz de bits (bytes).
+* Ahorre espacio cuando vamos a transferir datos a través de la red.
+* Uso eficiente de los recursos.
+* Utilizado para comprimir datos y algoritmos de encriptación.
 
-Vectores de bits
-
-    Tipo especializado para trabajar con matrices de bits (valores booleanos)
-    Sin desperdicio de espacio
-    No hay un tipo "bit" en algunos lenguajes de programación, trabajamos con tipos más grandes para representar una matriz de bits (bytes)
-    Ahorre espacio cuando vamos a transferir datos a través de la red
-    Uso eficiente de los recursos.
-    Utilizado para comprimir datos y algoritmos de encriptación
-    Puede representar un vector de bits de la siguiente manera:
+Puedo representar un vector de bits de la siguiente manera:
 
 int bit_vector = 0;
 
-esto te da un vector de bits de 32 posiciones (4 bytes)
+Esto da un vector de bits de 32 posiciones (4 bytes)
 
-Función de la aptitud
+**Función fitness**
 
-    Definido sobre la representación genética
+* Definido sobre la representación genética
 
-    Mide la calidad de una solución dada
+* Mide la calidad de una solución dada
 
-    Define qué soluciones tienen muchas más probabilidades de sobrevivir y reproducirse
+* Define qué soluciones tienen muchas más probabilidades de sobrevivir y reproducirse
 
-    Queremos maximizar la sensación de plenitud dada la restricción de una cantidad de calorías.
+* Queremos maximizar la sensación de plenitud dada la restricción de una cantidad de calorías.
 
-    En nuestro ejemplo:
+    
 
-fitness(solution) = fullness(solution)+calories(solution)
+**Flujo de un algoritmo genético**
 
-fullnes(solution) = sum(fullness of each item in the solution)/sum(fullness all the possible items)
+* Crear población inicial
+* Calcular el fitness
+* Proceso de selección
+* Cruce entre los individuos
+* Algunos de los individuos resultantes se les pueden aplicar mutación o inversión
+* Esos individuos son introducidos en la población
+* ¿Terminó? Sí, fin. No, volver al paso 1.
 
-calories(solution) = x = abs(sum(calories of each item in the solution)-2000)
+**Población inicial**
 
-if(x==0){ x=1 x = 2000/x }
+* Generado aleatoriamente, cubriendo todo el espacio de búsqueda.
+* El tamaño de la población depende del problema (generalmente tiene varios cientos o miles).
+* La solución se puede sembrar en áreas donde se pueden encontrar soluciones óptimas.
+* Una población pequeña puede darle un máximo local, una población enorme requiere demasiados recursos computacionales.
 
-Flujo de un algorítmo genético
+**Selección**
 
-    Crear población inicial
-    Calcular el fitness
-    Proceso de selección
-    Cruce entre los individuos
-    Algunos de los individuos resultantes se les pueden aplicar mutación o inversión
-    Esos individuos son introducidos en la población
-    ¿Terminó? Sí, fin. No, volver al paso 1.
+* Durante cada generación, selecciona una parte de la población para crear una nueva generación.
+* Las personas se seleccionan en función de su estado físico (proporcional al estado físico).
+* Existen otros métodos para seleccionar individuos, por ejemplo, al azar.
 
-Población inicial
+**Reproducción**
 
-    Generado aleatoriamente, cubriendo todo el espacio de búsqueda.
-    El tamaño de la población depende del problema (generalmente tiene varios cientos o miles).
-    La solución se puede sembrar en áreas donde se pueden encontrar soluciones óptimas.
-    Una población pequeña puede darle un máximo local, una población enorme requiere demasiados recursos computacionales.
+* Crossover
+* Mutación
+* Inversión
 
-Selección
+Para cada nueva solución, se selecciona un par de padres (proporcional a su estado físico).
 
-    Durante cada generación, selecciona una parte de la población para crear una nueva generación.
-    Las personas se seleccionan en función de su estado físico (proporcional al estado físico).
-    Existen otros métodos para seleccionar individuos, por ejemplo, al azar.
+**Mutación e inversión**
 
-Reproducción
+* Mutación (baja probabilidad) e inversión (muy baja probabilidad).
+* En la mutación seleccionamos un bit aleatorio y agregamos 1, descartamos el desbordamiento.
+* En la inversión, seleccione una cadena aleatoria de bits y aplique el complemento a esta cadena.
 
-    Crossover, mutación e inversión.
-    Para cada nueva solución, seleccione un par de padres (proporcional a su estado físico).
-
-Mutación e inversión
-
-    Mutación (baja probabilidad) e inversión (muy baja probabilidad).
-    En la mutación seleccionamos un bit aleatorio y agregamos 1, descartamos el desbordamiento.
-    En la inversión, seleccione una cadena aleatoria de bits y aplique el complemento a esta cadena.
-
-
+![](https://media.geeksforgeeks.org/wp-content/uploads/genetic-algorithm2.png)
 
