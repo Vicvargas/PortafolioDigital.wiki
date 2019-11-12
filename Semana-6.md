@@ -130,7 +130,6 @@ Fórmula: middle = low + ((number - array[low])*(high - low) / (array[high] - ar
 
 Permite mapear un conjunto grande de datos. Permite convertir una llave en un índice. Cada bucket (slot) en el hash table tiene asignado un set de datos. Puede mapear varias keys al mismo índice.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Hash_table_4_1_1_0_0_1_0_LL.svg/1200px-Hash_table_4_1_1_0_0_1_0_LL.svg.png)
 
 **Aritmética Modular**
 
