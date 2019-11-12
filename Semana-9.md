@@ -71,32 +71,32 @@ Functional requirements: Algo que deba realizar el producto.
 
 Non-functional requirements: Describir cómo deben funcionar las funcionalidades. (Atributos de calidad)
 
-ISO/IEC 9126-I Software Quality
+**ISO/IEC 9126-I Software Quality**
 
 Generally accepted software quality standard
 
 ![](https://cdn.softwaretestinghelp.com/wp-content/qa/uploads/2018/11/what-is-SQA-2.jpg)
 
-Se divide en : 
+**Se divide en: **
 
-Modelo de calidad
+* Modelo de calidad
 
-Métricas internas
+* Métricas internas
 
-Métricas externas
+* Métricas externas
 
-Calidad en el uso de métricas
+**Calidad en el uso de métricas**
 
 Enfocado en el producto y no en el proceso pero no significa que no sea importante para QA.
 
 El modelo define atributos internos y externos.
 
-Internos: Estructua del software arquitectura código atributos estáticos.
+**Internos:** Estructua del software arquitectura código atributos estáticos.
 
-Externos: Cómo se comporta el software ante ciertas circunstancias.
+**Externos:** Cómo se comporta el software ante ciertas circunstancias.
 
 
-External and internal: Categories
+**External and internal: Categorías**
 
 Functionality Reliability Usability Efficiency Maintainability Portability
 
