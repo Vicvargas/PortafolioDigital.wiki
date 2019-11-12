@@ -7,7 +7,7 @@ No hubo lecciones.
 
 # **Actividad**
 
-Realizamos los quices 8 y 9. También realizamos las exposiciones de los algoritmos de compresión.
+Realizamos las exposiciones sobre los algoritmos de compresión.
 
 
 ## **LZ77**
