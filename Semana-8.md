@@ -127,37 +127,38 @@ Solución reutilizable y general para un problema común. Contiene la descripci�
 
 Elementos que tienen los patrones:
 
-NOmbre
+Nombre
+
 Problema
-SOlución
-COnsecuencias - POsitivas o Negaticas
 
+Solución
 
-The gang of four.
+Consecuencias - Positivas o Negativas
+
 
 Se clasifican en dos categorías: Propósito y alcance.
 
 
 Purpose: Reflects what a pattern does.
-Scope: SI el patrón es para clases u objetos.
+Scope: Si el patrón es para clases u objetos.
 
 
-Crecionales
+### **Crecionales**
 
 Cómo se crea el objeto. Permiten abstraer el proceso de instanciación.
 
-EStructurales
+### **Estructurales**
 
 Composición entre clases u objetos.
 
-COmportamiento
+### **Comportamiento**
 
 Cómo la interacción entre clases u objetos permiten brindar una nueva funcionalidad.
 
 Encapsular el conocimiento acerca de cuáles clases concretas utiliza el sistema.
 
 
-Builder
+### **Builder**
 
 Separar la construcción de un objeto complejo.
 
@@ -170,21 +171,21 @@ Cuando puedo tener componentes del producto y ensamblarlos al final.
 Estructurales
 Relacionados a composición entre objetos y clases para dcrear nuevas funcionalidades.
 
-Facade
+### **Facade**
 
 LOs clientes se comunican con el subsistema enviando solicitudes al FAcade.
 
-Aplica cunado:
+Aplica cuando:
 
 Quiero dar vista simple.
 El Facade desacopla el subsistema de los clientes.
 Quiero definir un único punto de entrada para un sistema.
 
-Adapter
+### **Adapter**
 
 Permite que dos clases que son incompatibles puedan comunicarse.
 Aplica cuando:
 
 Tengo clases que de otra forma no podrían trabajar juntas.
 
-Patrones de comportamiento
+### **Patrones de comportamiento**
