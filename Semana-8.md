@@ -98,17 +98,17 @@ Realizamos la primera actividad de la bitácora.
 `import java.util.*; `
 
 `public class HashTable { `
-    `private Hashtable<Integer, String> hm;`
-`public HashTable() {`
-	`hm = new Hashtable<Integer, String>(); `
+    `private Hashtable<Integer, String> hm; `
+    `public HashTable() { `
+    `hm = new Hashtable<Integer, String>(); `
 `}`
 
-`public int aritmeticaModular(int llave) {`
+`public int aritmeticaModular(int llave) { `
 
-	`//Elegimos un número primo para definir los buckets`
+	`//Elegimos un número primo para definir los buckets `
 
-	`int primo = 2;`
-	`return llave%primo;`
+	`int primo = 2; `
+	`return llave%primo; `
 `}`
 
 `public int midSquare(int llave) {`
