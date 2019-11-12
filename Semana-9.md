@@ -77,7 +77,7 @@ Generally accepted software quality standard
 
 ![](https://cdn.softwaretestinghelp.com/wp-content/qa/uploads/2018/11/what-is-SQA-2.jpg)
 
-**Se divide en: **
+**Se divide en:**
 
 * Modelo de calidad
 
