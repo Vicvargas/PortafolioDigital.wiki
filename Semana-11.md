@@ -20,20 +20,23 @@ Cada plato está dividido en miles de círculos concéntricos. Estas pistas se a
 
     * Toda la información se almacena en pistas.
 
-    *La pista externa es la pista 0.
+    * La pista externa es la pista 0.
 
-    *Cada pista puede almacenar una gran cantidad de datos contando hasta miles de bytes.
+    * Cada pista puede almacenar una gran cantidad de datos contando hasta miles de bytes.
 
-    *Hay pistas en ambos lados del plato.
+    * Hay pistas en ambos lados del plato.
 
-Sectores: cada pista se divide en pequeñas unidades llamadas sectores. Es la unidad básica de almacenamiento de datos en un HDD.
+### **Sectores**
+
+Cada pista se divide en pequeñas unidades llamadas sectores. Es la unidad básica de almacenamiento de datos en un HDD.
 
     Una sola pista puede tener miles de sectores y cada sector puede contener más de 512 bytes.
-    Se necesitan unos pocos bytes adicionales para mantener las estructuras de control y la detección y corrección de errores.
-    Los sectores se agrupan en grupos.
+    Se necesitan unos pocos bytes adicionales para mantener las estructuras de control y la detección y corrección de errores. Los sectores se agrupan en grupos.
     Las brechas intersectoriales permiten detectar el inicio y el final de un sector.
 
-Cabezas de lectura / escritura: interfaz entre el campo magnético donde se almacenan los datos y los componentes electrónicos en el disco duro.
+### **Cabezas de lectura / escritura**
+
+ Interfaz entre el campo magnético donde se almacenan los datos y los componentes electrónicos en el disco duro.
 
     Convierte los bits en pulsos magnéticos cuando se va a almacenar en el plato.
     Realiza el proceso inverso para leer información del disco.
